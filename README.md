@@ -38,6 +38,3 @@ python rag/build_index.py
 - `app/main.py` — FastAPI `/ask` endpoint
 - `app/streamlit_app.py` — chat-first water-themed UI
 
-## What's deliberately NOT built (say this in the pitch)
-Excel-upload pipeline, schema validation UI, monthly snapshots/archival, MongoDB persistence —
-all real POSEIDON.md features, scoped out on purpose for the 36-hour build. Framed as "Phase 2."
