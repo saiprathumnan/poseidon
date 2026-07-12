@@ -1,0 +1,649 @@
+Site ID,Country Code,Country,Overall Risk,Physical Scarcity,Physical Flood,riskPhysicalQuality,Physical Overall,Regulatory Overall,Infrastructure Overall,Reputational Overall,Water Stress,site_code,industry
+EG-Site-001 (Textile),EG,Egypt,4,3,4,5,5,3,4,3.0,5,EG-Site-001,Textile
+CN-Site-002 (Textile),CN,China,3,3,4,3,4,2,2,2.0,2,CN-Site-002,Textile
+VN-Site-003 (Manufacturing),VN,Vietnam,3,3,5,2,5,3,2,3.0,2,VN-Site-003,Manufacturing
+TR-Site-004 (Manufacturing),TR,Turkey,3,2,3,3,3,2,3,3.0,4,TR-Site-004,Manufacturing
+KH-Site-005 (Textile),KH,Cambodia,3,3,5,3,5,3,2,2.0,5,KH-Site-005,Textile
+TW-Site-006 (Manufacturing),TW,Taiwan,3,2,4,4,4,1,0,4.0,2,TW-Site-006,Manufacturing
+VN-Site-007 (Manufacturing),VN,Vietnam,3,3,5,4,5,3,2,3.0,5,VN-Site-007,Manufacturing
+CN-Site-008 (Textile),CN,China,3,2,5,3,5,2,2,3.0,5,CN-Site-008,Textile
+CN-Site-009 (Textile),CN,China,3,2,5,4,5,2,2,2.0,1,CN-Site-009,Textile
+TH-Site-010 (Textile),TH,Thailand,3,3,4,3,4,3,3,3.0,4,TH-Site-010,Textile
+VN-Site-011 (Manufacturing),VN,Vietnam,3,3,5,3,5,3,2,2.0,5,VN-Site-011,Manufacturing
+IN-Site-012 (Manufacturing),IN,India,4,4,4,4,4,3,3,3.0,5,IN-Site-012,Manufacturing
+VN-Site-013 (Manufacturing),VN,Vietnam,3,3,5,3,5,3,2,2.0,5,VN-Site-013,Manufacturing
+VN-Site-014 (Textile),VN,Vietnam,3,2,5,3,5,3,2,2.0,2,VN-Site-014,Textile
+VN-Site-015 (Manufacturing),VN,Vietnam,3,3,5,2,5,3,2,2.0,2,VN-Site-015,Manufacturing
+CN-Site-016 (Footwear),CN,China,3,2,5,4,5,2,2,2.0,1,CN-Site-016,Footwear
+CN-Site-017 (Manufacturing),CN,China,3,2,5,3,5,2,2,2.0,3,CN-Site-017,Manufacturing
+VN-Site-018 (Textile),VN,Vietnam,3,3,5,3,5,3,2,4.0,2,VN-Site-018,Textile
+ID-Site-019 (Manufacturing),ID,Indonesia,3,1,5,4,5,2,2,4.0,4,ID-Site-019,Manufacturing
+CN-Site-020 (Manufacturing),CN,China,3,2,5,4,5,2,2,2.0,1,CN-Site-020,Manufacturing
+CN-Site-021 (Manufacturing),CN,China,3,2,4,3,4,2,2,2.0,1,CN-Site-021,Manufacturing
+CN-Site-022 (Textile),CN,China,3,2,5,3,5,2,2,2.0,5,CN-Site-022,Textile
+ID-Site-023 (Manufacturing),ID,Indonesia,3,2,5,4,5,2,2,4.0,4,ID-Site-023,Manufacturing
+BR-Site-024 (Manufacturing),BR,Brazil,3,2,5,4,5,3,3,3.0,1,BR-Site-024,Manufacturing
+TH-Site-025 (Textile),TH,Thailand,3,3,4,3,4,3,3,3.0,5,TH-Site-025,Textile
+BR-Site-026 (Manufacturing),BR,Brazil,3,1,5,3,5,3,3,3.0,1,BR-Site-026,Manufacturing
+KR-Site-027 (Manufacturing),KR,South Korea,3,3,5,3,5,1,2,3.0,1,KR-Site-027,Manufacturing
+CN-Site-028 (Manufacturing),CN,China,3,2,5,4,5,2,2,2.0,1,CN-Site-028,Manufacturing
+US-Site-029 (Manufacturing),US,United States,3,2,5,3,5,1,4,3.0,1,US-Site-029,Manufacturing
+US-Site-030 (Manufacturing),US,United States,3,3,4,4,4,1,4,4.0,4,US-Site-030,Manufacturing
+CN-Site-031 (Manufacturing),CN,China,3,1,5,3,5,2,2,2.0,1,CN-Site-031,Manufacturing
+JO-Site-032 (Textile),JO,Jordan,3,4,2,3,4,2,2,2.0,5,JO-Site-032,Textile
+CN-Site-033 (Footwear),CN,China,3,2,4,3,4,2,2,2.0,4,CN-Site-033,Footwear
+VN-Site-034 (Textile),VN,Vietnam,3,3,5,2,5,3,2,2.0,2,VN-Site-034,Textile
+MY-Site-035 (Textile),MY,Malaysia,3,2,4,3,4,2,4,5.0,1,MY-Site-035,Textile
+TR-Site-036 (Manufacturing),TR,Turkey,3,2,3,3,3,2,3,3.0,4,TR-Site-036,Manufacturing
+ID-Site-037 (Footwear),ID,Indonesia,4,3,4,4,4,3,4,3.0,4,ID-Site-037,Footwear
+VN-Site-038 (Manufacturing),VN,Vietnam,3,3,5,3,5,3,2,2.0,2,VN-Site-038,Manufacturing
+CN-Site-039 (Manufacturing),CN,China,3,3,5,3,5,2,2,2.0,4,CN-Site-039,Manufacturing
+KH-Site-040 (Textile),KH,Cambodia,3,3,5,4,5,3,2,2.0,2,KH-Site-040,Textile
+VN-Site-041 (Manufacturing),VN,Vietnam,3,3,5,2,5,3,2,2.0,2,VN-Site-041,Manufacturing
+TH-Site-042 (Textile),TH,Thailand,4,3,5,4,5,3,3,3.0,5,TH-Site-042,Textile
+VN-Site-043 (Manufacturing),VN,Vietnam,3,2,5,4,5,3,2,3.0,2,VN-Site-043,Manufacturing
+TH-Site-044 (Manufacturing),TH,Thailand,3,3,4,5,5,3,3,2.0,4,TH-Site-044,Manufacturing
+CN-Site-045 (Textile),CN,China,2,2,3,3,3,2,2,2.0,3,CN-Site-045,Textile
+PK-Site-046 (Textile),PK,Pakistan,3,3,4,4,4,3,3,2.0,5,PK-Site-046,Textile
+VN-Site-047 (Textile),VN,Vietnam,4,3,5,5,5,3,2,3.0,2,VN-Site-047,Textile
+VN-Site-048 (Manufacturing),VN,Vietnam,3,3,5,2,5,3,2,2.0,2,VN-Site-048,Manufacturing
+VN-Site-049 (Manufacturing),VN,Vietnam,3,1,5,3,5,3,2,3.0,3,VN-Site-049,Manufacturing
+PK-Site-050 (Textile),PK,Pakistan,3,3,4,5,5,3,3,2.0,5,PK-Site-050,Textile
+CN-Site-051 (Manufacturing),CN,China,3,2,5,4,5,2,2,2.0,1,CN-Site-051,Manufacturing
+TW-Site-052 (Manufacturing),TW,Taiwan,3,2,4,4,4,1,0,4.0,2,TW-Site-052,Manufacturing
+CN-Site-053 (Manufacturing),CN,China,3,2,4,3,4,2,2,2.0,4,CN-Site-053,Manufacturing
+TR-Site-054 (Manufacturing),TR,Turkey,3,4,2,2,4,2,3,3.0,4,TR-Site-054,Manufacturing
+VN-Site-055 (Manufacturing),VN,Vietnam,4,3,5,5,5,3,2,3.0,2,VN-Site-055,Manufacturing
+TW-Site-056 (Textile),TW,Taiwan,3,1,4,5,5,1,0,3.0,2,TW-Site-056,Textile
+GE-Site-057 (Textile),GE,Unknown,3,2,4,3,4,3,4,3.0,1,GE-Site-057,Textile
+CN-Site-058 (Manufacturing),CN,China,3,2,4,3,4,2,2,2.0,4,CN-Site-058,Manufacturing
+CN-Site-059 (Textile),CN,China,3,3,4,4,4,2,2,2.0,5,CN-Site-059,Textile
+KR-Site-060 (Manufacturing),KR,South Korea,3,3,5,3,5,1,2,2.0,1,KR-Site-060,Manufacturing
+CN-Site-061 (Footwear),CN,China,3,1,5,3,5,2,2,2.0,3,CN-Site-061,Footwear
+TW-Site-062 (Manufacturing),TW,Taiwan,3,1,4,4,4,1,0,5.0,2,TW-Site-062,Manufacturing
+LK-Site-063 (Textile),LK,Sri Lanka,3,3,4,4,4,3,3,3.0,3,LK-Site-063,Textile
+MX-Site-064 (Manufacturing),MX,Mexico,4,3,3,5,5,3,4,4.0,3,MX-Site-064,Manufacturing
+VN-Site-065 (Manufacturing),VN,Vietnam,3,2,5,3,5,3,2,3.0,3,VN-Site-065,Manufacturing
+CN-Site-066 (Textile),CN,China,3,3,5,3,5,2,2,2.0,4,CN-Site-066,Textile
+ID-Site-067 (Textile),ID,Indonesia,3,1,4,4,4,2,2,3.0,4,ID-Site-067,Textile
+LK-Site-068 (Textile),LK,Sri Lanka,3,2,4,4,4,3,3,3.0,3,LK-Site-068,Textile
+SV-Site-069 (Manufacturing),SV,El Salvador,3,2,5,3,5,3,4,3.0,4,SV-Site-069,Manufacturing
+KR-Site-070 (Manufacturing),KR,South Korea,3,3,5,3,5,1,2,2.0,3,KR-Site-070,Manufacturing
+VN-Site-071 (Chemical),VN,Vietnam,3,3,5,2,5,3,2,3.0,2,VN-Site-071,Chemical
+ID-Site-072 (Chemical),ID,Indonesia,3,2,5,4,5,2,2,3.0,4,ID-Site-072,Chemical
+ID-Site-073 (Manufacturing),ID,Indonesia,3,2,4,3,4,2,2,4.0,5,ID-Site-073,Manufacturing
+JP-Site-074 (Manufacturing),JP,Japan,2,2,4,2,4,1,2,2.0,2,JP-Site-074,Manufacturing
+CN-Site-075 (Manufacturing),CN,China,3,2,4,3,4,2,2,2.0,3,CN-Site-075,Manufacturing
+VN-Site-076 (Manufacturing),VN,Vietnam,3,3,5,3,5,3,2,2.0,5,VN-Site-076,Manufacturing
+IN-Site-077 (Footwear),IN,India,4,4,5,4,5,3,2,4.0,5,IN-Site-077,Footwear
+CN-Site-078 (Manufacturing),CN,China,2,3,3,2,3,2,2,2.0,5,CN-Site-078,Manufacturing
+ID-Site-079 (Manufacturing),ID,Indonesia,3,1,5,4,5,2,2,4.0,4,ID-Site-079,Manufacturing
+VN-Site-080 (Textile),VN,Vietnam,4,3,5,5,5,3,2,3.0,2,VN-Site-080,Textile
+ID-Site-081 (Manufacturing),ID,Indonesia,3,1,4,4,4,2,2,3.0,4,ID-Site-081,Manufacturing
+EG-Site-082 (Textile),EG,Egypt,4,5,3,3,5,3,4,3.0,5,EG-Site-082,Textile
+IN-Site-083 (Footwear),IN,India,3,4,4,3,4,3,3,3.0,5,IN-Site-083,Footwear
+ID-Site-084 (Manufacturing),ID,Indonesia,3,2,4,3,4,2,2,4.0,5,ID-Site-084,Manufacturing
+PK-Site-085 (Manufacturing),PK,Pakistan,3,4,4,4,4,3,3,2.0,5,PK-Site-085,Manufacturing
+CN-Site-086 (Manufacturing),CN,China,3,3,4,4,4,2,2,2.0,3,CN-Site-086,Manufacturing
+VN-Site-087 (Manufacturing),VN,Vietnam,3,3,5,3,5,3,2,2.0,2,VN-Site-087,Manufacturing
+TW-Site-088 (Manufacturing),TW,Taiwan,3,2,4,4,4,1,0,4.0,2,TW-Site-088,Manufacturing
+GT-Site-089 (Manufacturing),GT,Guatemala,3,2,4,3,4,4,3,2.0,3,GT-Site-089,Manufacturing
+CN-Site-090 (Leather),CN,China,3,2,4,3,4,2,2,4.0,3,CN-Site-090,Leather
+CN-Site-091 (Manufacturing),CN,China,3,3,3,3,3,2,2,2.0,5,CN-Site-091,Manufacturing
+ID-Site-092 (Manufacturing),ID,Indonesia,3,2,5,2,5,2,2,4.0,5,ID-Site-092,Manufacturing
+VN-Site-093 (Manufacturing),VN,Vietnam,3,3,5,3,5,3,2,2.0,5,VN-Site-093,Manufacturing
+CN-Site-094 (Footwear),CN,China,3,1,5,3,5,2,2,2.0,1,CN-Site-094,Footwear
+US-Site-095 (Manufacturing),US,United States,4,4,4,4,4,1,4,4.0,5,US-Site-095,Manufacturing
+CN-Site-096 (Textile),CN,China,3,3,5,3,5,2,2,2.0,3,CN-Site-096,Textile
+VN-Site-097 (Textile),VN,Vietnam,3,3,5,2,5,3,2,4.0,2,VN-Site-097,Textile
+JP-Site-098 (Textile),JP,Japan,2,2,4,2,4,1,2,2.0,1,JP-Site-098,Textile
+BR-Site-099 (Manufacturing),BR,Brazil,3,1,5,4,5,3,3,3.0,1,BR-Site-099,Manufacturing
+KH-Site-100 (Textile),KH,Cambodia,3,3,5,4,5,3,2,3.0,1,KH-Site-100,Textile
+VN-Site-101 (Manufacturing),VN,Vietnam,3,3,5,2,5,3,2,2.0,2,VN-Site-101,Manufacturing
+KH-Site-102 (Manufacturing),KH,Cambodia,3,3,5,4,5,3,2,2.0,2,KH-Site-102,Manufacturing
+EG-Site-103 (Textile),EG,Egypt,3,5,2,4,5,3,4,2.0,5,EG-Site-103,Textile
+CN-Site-104 (Textile),CN,China,3,2,5,3,5,2,2,2.0,2,CN-Site-104,Textile
+CN-Site-105 (Manufacturing),CN,China,3,2,5,4,5,2,2,2.0,1,CN-Site-105,Manufacturing
+CN-Site-106 (Textile),CN,China,2,2,3,3,3,2,2,1.0,3,CN-Site-106,Textile
+VN-Site-107 (Textile),VN,Vietnam,4,3,5,5,5,3,2,3.0,2,VN-Site-107,Textile
+TH-Site-108 (Textile),TH,Thailand,3,3,5,4,5,3,3,2.0,4,TH-Site-108,Textile
+TW-Site-109 (Manufacturing),TW,Taiwan,3,2,4,4,4,1,0,3.0,2,TW-Site-109,Manufacturing
+ID-Site-110 (Textile),ID,Indonesia,3,2,4,3,4,2,2,4.0,5,ID-Site-110,Textile
+ID-Site-111 (Manufacturing),ID,Indonesia,3,2,4,3,4,2,2,4.0,5,ID-Site-111,Manufacturing
+IT-Site-112 (Manufacturing),IT,Italy,3,2,3,3,3,2,4,4.0,3,IT-Site-112,Manufacturing
+ID-Site-113 (Manufacturing),ID,Indonesia,3,2,5,4,5,2,2,3.0,4,ID-Site-113,Manufacturing
+HN-Site-114 (Manufacturing),HN,Honduras,3,1,5,3,5,4,4,3.0,1,HN-Site-114,Manufacturing
+VN-Site-115 (Manufacturing),VN,Vietnam,3,2,5,3,5,3,2,2.0,2,VN-Site-115,Manufacturing
+VN-Site-116 (Manufacturing),VN,Vietnam,3,2,5,3,5,3,2,2.0,2,VN-Site-116,Manufacturing
+VN-Site-117 (Manufacturing),VN,Vietnam,3,2,5,3,5,3,2,2.0,2,VN-Site-117,Manufacturing
+ID-Site-118 (Manufacturing),ID,Indonesia,3,1,5,4,5,2,2,3.0,4,ID-Site-118,Manufacturing
+ID-Site-119 (Textile),ID,Indonesia,3,2,4,3,4,2,2,4.0,5,ID-Site-119,Textile
+LK-Site-120 (Textile),LK,Sri Lanka,3,2,4,4,4,3,3,3.0,3,LK-Site-120,Textile
+CN-Site-121 (Textile),CN,China,2,3,3,2,3,2,2,2.0,5,CN-Site-121,Textile
+US-Site-122 (Manufacturing),US,United States,3,1,5,3,5,1,4,3.0,1,US-Site-122,Manufacturing
+VN-Site-123 (Textile),VN,Vietnam,4,2,4,3,4,3,4,5.0,4,VN-Site-123,Textile
+CN-Site-124 (Footwear),CN,China,3,2,4,3,4,2,2,2.0,4,CN-Site-124,Footwear
+TW-Site-125 (Manufacturing),TW,Taiwan,3,2,4,4,4,1,0,3.0,2,TW-Site-125,Manufacturing
+ID-Site-126 (Manufacturing),ID,Indonesia,3,2,4,2,4,2,2,4.0,5,ID-Site-126,Manufacturing
+TH-Site-127 (Textile),TH,Thailand,4,4,5,3,5,3,3,3.0,4,TH-Site-127,Textile
+ID-Site-128 (Manufacturing),ID,Indonesia,3,1,4,4,4,2,2,3.0,4,ID-Site-128,Manufacturing
+CN-Site-129 (Manufacturing),CN,China,3,2,5,4,5,2,2,2.0,1,CN-Site-129,Manufacturing
+LK-Site-130 (Manufacturing),LK,Sri Lanka,3,3,3,4,4,3,3,3.0,3,LK-Site-130,Manufacturing
+CN-Site-131 (Footwear),CN,China,3,2,5,4,5,2,2,2.0,3,CN-Site-131,Footwear
+ID-Site-132 (Manufacturing),ID,Indonesia,3,2,4,3,4,2,2,4.0,5,ID-Site-132,Manufacturing
+VN-Site-133 (Manufacturing),VN,Vietnam,3,3,5,3,5,3,3,3.0,5,VN-Site-133,Manufacturing
+VN-Site-134 (Textile),VN,Vietnam,3,2,3,3,3,3,2,2.0,2,VN-Site-134,Textile
+VN-Site-135 (Textile),VN,Vietnam,3,3,5,2,5,3,2,3.0,2,VN-Site-135,Textile
+TW-Site-136 (Manufacturing),TW,Taiwan,3,2,4,4,4,1,0,3.0,2,TW-Site-136,Manufacturing
+VN-Site-137 (Manufacturing),VN,Vietnam,3,3,5,5,5,3,2,2.0,2,VN-Site-137,Manufacturing
+JP-Site-138 (Manufacturing),JP,Japan,3,3,4,4,4,1,2,2.0,2,JP-Site-138,Manufacturing
+VN-Site-139 (Manufacturing),VN,Vietnam,3,2,5,3,5,3,2,3.0,2,VN-Site-139,Manufacturing
+VN-Site-140 (Footwear),VN,Vietnam,4,3,5,5,5,3,2,3.0,2,VN-Site-140,Footwear
+AR-Site-141 (Manufacturing),AR,Unknown,4,2,3,5,5,3,5,4.0,1,AR-Site-141,Manufacturing
+VN-Site-142 (Manufacturing),VN,Vietnam,3,3,5,2,5,3,2,2.0,2,VN-Site-142,Manufacturing
+CN-Site-143 (Textile),CN,China,3,3,4,3,4,2,2,2.0,5,CN-Site-143,Textile
+US-Site-144 (Manufacturing),US,United States,3,2,4,3,4,1,4,4.0,5,US-Site-144,Manufacturing
+VN-Site-145 (Textile),VN,Vietnam,3,3,5,2,5,3,2,2.0,2,VN-Site-145,Textile
+VN-Site-146 (Manufacturing),VN,Vietnam,3,2,5,3,5,3,2,3.0,1,VN-Site-146,Manufacturing
+CN-Site-147 (Textile),CN,China,3,2,5,4,5,2,2,2.0,1,CN-Site-147,Textile
+ID-Site-148 (Leather),ID,Indonesia,3,1,3,4,4,2,2,3.0,4,ID-Site-148,Leather
+BG-Site-149 (Textile),BG,Unknown,3,2,4,3,4,2,4,2.0,1,BG-Site-149,Textile
+CN-Site-150 (Textile),CN,China,3,2,5,3,5,2,2,2.0,3,CN-Site-150,Textile
+CN-Site-151 (Textile),CN,China,2,2,3,3,3,2,2,2.0,3,CN-Site-151,Textile
+TR-Site-152 (Manufacturing),TR,Turkey,3,1,3,3,3,2,3,3.0,2,TR-Site-152,Manufacturing
+VN-Site-153 (Textile),VN,Vietnam,3,2,5,4,5,3,2,3.0,2,VN-Site-153,Textile
+VN-Site-154 (Manufacturing),VN,Vietnam,3,2,5,3,5,3,2,2.0,2,VN-Site-154,Manufacturing
+ID-Site-155 (Textile),ID,Indonesia,3,2,4,3,4,2,2,4.0,5,ID-Site-155,Textile
+CN-Site-156 (Manufacturing),CN,China,3,2,4,4,4,2,2,2.0,3,CN-Site-156,Manufacturing
+TH-Site-157 (Textile),TH,Thailand,3,4,4,3,4,3,3,3.0,5,TH-Site-157,Textile
+SV-Site-158 (Manufacturing),SV,El Salvador,3,3,4,3,4,3,4,3.0,2,SV-Site-158,Manufacturing
+ID-Site-159 (Manufacturing),ID,Indonesia,3,1,5,4,5,2,2,3.0,4,ID-Site-159,Manufacturing
+CN-Site-160 (Manufacturing),CN,China,3,2,5,3,5,2,2,2.0,5,CN-Site-160,Manufacturing
+CN-Site-161 (Footwear),CN,China,3,1,5,4,5,2,2,2.0,3,CN-Site-161,Footwear
+ID-Site-162 (Manufacturing),ID,Indonesia,3,2,4,3,4,2,2,3.0,5,ID-Site-162,Manufacturing
+TH-Site-163 (Manufacturing),TH,Thailand,3,3,4,5,5,3,3,2.0,4,TH-Site-163,Manufacturing
+CN-Site-164 (Manufacturing),CN,China,3,2,5,4,5,2,2,2.0,2,CN-Site-164,Manufacturing
+CN-Site-165 (Textile),CN,China,3,2,5,4,5,2,2,2.0,2,CN-Site-165,Textile
+IN-Site-166 (Textile),IN,India,3,3,4,4,4,3,3,3.0,4,IN-Site-166,Textile
+CN-Site-167 (Manufacturing),CN,China,3,2,5,4,5,2,2,2.0,2,CN-Site-167,Manufacturing
+CN-Site-168 (Leather),CN,China,3,2,5,4,5,2,2,2.0,1,CN-Site-168,Leather
+VN-Site-169 (Manufacturing),VN,Vietnam,3,2,5,4,5,3,2,3.0,2,VN-Site-169,Manufacturing
+US-Site-170 (Manufacturing),US,United States,3,3,4,4,4,1,4,3.0,2,US-Site-170,Manufacturing
+LK-Site-171 (Manufacturing),LK,Sri Lanka,3,2,4,4,4,3,3,3.0,3,LK-Site-171,Manufacturing
+CN-Site-172 (Manufacturing),CN,China,3,2,5,3,5,2,2,2.0,2,CN-Site-172,Manufacturing
+VN-Site-173 (Manufacturing),VN,Vietnam,3,3,5,3,5,3,2,2.0,2,VN-Site-173,Manufacturing
+VN-Site-174 (Manufacturing),VN,Vietnam,3,2,5,4,5,3,2,3.0,2,VN-Site-174,Manufacturing
+EG-Site-175 (Textile),EG,Egypt,3,4,3,4,4,3,4,2.0,5,EG-Site-175,Textile
+PH-Site-176 (Manufacturing),PH,Philippines,3,2,5,4,5,2,4,2.0,3,PH-Site-176,Manufacturing
+KH-Site-177 (Textile),KH,Cambodia,3,3,5,4,5,3,2,3.0,2,KH-Site-177,Textile
+VN-Site-178 (Textile),VN,Vietnam,3,3,5,2,5,3,2,2.0,2,VN-Site-178,Textile
+US-Site-179 (Manufacturing),US,United States,3,3,4,4,4,1,4,4.0,4,US-Site-179,Manufacturing
+TH-Site-180 (Textile),TH,Thailand,3,3,5,3,5,3,3,3.0,1,TH-Site-180,Textile
+HN-Site-181 (Manufacturing),HN,Honduras,3,1,5,3,5,4,4,3.0,1,HN-Site-181,Manufacturing
+TW-Site-182 (Textile),TW,Taiwan,3,2,4,4,4,1,0,4.0,2,TW-Site-182,Textile
+US-Site-183 (Manufacturing),US,United States,3,3,3,2,3,1,4,4.0,2,US-Site-183,Manufacturing
+IN-Site-184 (Manufacturing),IN,India,3,3,4,4,4,3,3,3.0,5,IN-Site-184,Manufacturing
+ID-Site-185 (Manufacturing),ID,Indonesia,3,2,5,2,5,2,2,3.0,5,ID-Site-185,Manufacturing
+VN-Site-186 (Textile),VN,Vietnam,3,2,5,3,5,3,2,3.0,2,VN-Site-186,Textile
+TR-Site-187 (Manufacturing),TR,Turkey,3,3,3,4,4,2,3,2.0,5,TR-Site-187,Manufacturing
+VN-Site-188 (Manufacturing),VN,Vietnam,3,2,5,3,5,3,2,3.0,2,VN-Site-188,Manufacturing
+KH-Site-189 (Textile),KH,Cambodia,3,3,5,4,5,3,2,2.0,2,KH-Site-189,Textile
+VN-Site-190 (Manufacturing),VN,Vietnam,3,3,5,3,5,3,2,1.0,5,VN-Site-190,Manufacturing
+ID-Site-191 (Manufacturing),ID,Indonesia,3,2,5,4,5,2,2,3.0,4,ID-Site-191,Manufacturing
+CN-Site-192 (Footwear),CN,China,3,3,3,3,3,2,2,3.0,5,CN-Site-192,Footwear
+VN-Site-193 (Manufacturing),VN,Vietnam,3,3,5,2,5,3,2,2.0,2,VN-Site-193,Manufacturing
+VN-Site-194 (Textile),VN,Vietnam,3,3,5,3,5,3,2,2.0,2,VN-Site-194,Textile
+VN-Site-195 (Leather),VN,Vietnam,3,2,5,3,5,3,2,3.0,2,VN-Site-195,Leather
+IN-Site-196 (Manufacturing),IN,India,3,3,4,3,4,3,3,3.0,3,IN-Site-196,Manufacturing
+US-Site-197 (Manufacturing),US,United States,3,2,5,3,5,1,4,4.0,1,US-Site-197,Manufacturing
+ID-Site-198 (Manufacturing),ID,Indonesia,3,2,4,2,4,2,2,3.0,5,ID-Site-198,Manufacturing
+VN-Site-199 (Manufacturing),VN,Vietnam,3,2,5,3,5,3,2,3.0,1,VN-Site-199,Manufacturing
+MX-Site-200 (Manufacturing),MX,Mexico,3,3,3,4,4,3,4,3.0,2,MX-Site-200,Manufacturing
+TH-Site-201 (Textile),TH,Thailand,3,3,5,4,5,3,3,2.0,4,TH-Site-201,Textile
+ID-Site-202 (Manufacturing),ID,Indonesia,3,2,4,3,4,2,2,4.0,5,ID-Site-202,Manufacturing
+CN-Site-203 (Footwear),CN,China,2,1,4,3,4,2,2,2.0,2,CN-Site-203,Footwear
+VN-Site-204 (Footwear),VN,Vietnam,3,2,3,3,3,3,2,2.0,2,VN-Site-204,Footwear
+VN-Site-205 (Manufacturing),VN,Vietnam,3,3,5,2,5,3,2,3.0,2,VN-Site-205,Manufacturing
+VN-Site-206 (Manufacturing),VN,Vietnam,3,3,5,2,5,3,2,2.0,2,VN-Site-206,Manufacturing
+KR-Site-207 (Manufacturing),KR,South Korea,3,2,5,3,5,1,2,2.0,3,KR-Site-207,Manufacturing
+VN-Site-208 (Manufacturing),VN,Vietnam,4,3,5,5,5,3,2,3.0,2,VN-Site-208,Manufacturing
+TR-Site-209 (Manufacturing),TR,Turkey,3,3,3,3,3,2,3,3.0,3,TR-Site-209,Manufacturing
+US-Site-210 (Textile),US,United States,3,3,4,3,4,1,4,4.0,5,US-Site-210,Textile
+CN-Site-211 (Manufacturing),CN,China,3,2,5,4,5,2,2,2.0,1,CN-Site-211,Manufacturing
+KH-Site-212 (Textile),KH,Cambodia,3,3,5,4,5,3,2,3.0,1,KH-Site-212,Textile
+TW-Site-213 (Textile),TW,Taiwan,3,4,4,4,4,2,0,3.0,5,TW-Site-213,Textile
+KR-Site-214 (Print & Dye),KR,South Korea,3,3,4,3,4,1,2,3.0,3,KR-Site-214,Print & Dye
+CN-Site-215 (Manufacturing),CN,China,3,2,5,3,5,2,2,2.0,5,CN-Site-215,Manufacturing
+US-Site-216 (Manufacturing),US,United States,3,1,4,3,4,1,4,3.0,1,US-Site-216,Manufacturing
+KR-Site-217 (Manufacturing),KR,South Korea,3,2,5,3,5,1,2,2.0,3,KR-Site-217,Manufacturing
+ID-Site-218 (Manufacturing),ID,Indonesia,3,1,4,4,4,2,2,3.0,4,ID-Site-218,Manufacturing
+VN-Site-219 (Manufacturing),VN,Vietnam,3,2,5,3,5,3,2,3.0,2,VN-Site-219,Manufacturing
+VN-Site-220 (Manufacturing),VN,Vietnam,3,2,4,3,4,3,2,3.0,2,VN-Site-220,Manufacturing
+CN-Site-221 (Manufacturing),CN,China,3,2,5,3,5,2,2,2.0,5,CN-Site-221,Manufacturing
+GT-Site-222 (Manufacturing),GT,Guatemala,3,2,4,3,4,4,3,2.0,3,GT-Site-222,Manufacturing
+IT-Site-223 (Manufacturing),IT,Italy,3,2,5,3,5,2,4,4.0,1,IT-Site-223,Manufacturing
+MD-Site-224 (Manufacturing),MD,Unknown,3,3,3,3,3,3,4,2.0,3,MD-Site-224,Manufacturing
+ID-Site-225 (Manufacturing),ID,Indonesia,3,1,5,4,5,2,2,4.0,4,ID-Site-225,Manufacturing
+VN-Site-226 (Manufacturing),VN,Vietnam,3,3,5,2,5,3,2,2.0,2,VN-Site-226,Manufacturing
+TW-Site-227 (Manufacturing),TW,Taiwan,3,1,4,5,5,1,0,4.0,2,TW-Site-227,Manufacturing
+VN-Site-228 (Manufacturing),VN,Vietnam,4,3,5,5,5,3,2,3.0,2,VN-Site-228,Manufacturing
+VN-Site-229 (Textile),VN,Vietnam,3,3,5,2,5,3,2,2.0,2,VN-Site-229,Textile
+VN-Site-230 (Footwear),VN,Vietnam,4,3,5,5,5,3,4,4.0,2,VN-Site-230,Footwear
+EG-Site-231 (Textile),EG,Egypt,4,3,4,5,5,3,4,2.0,5,EG-Site-231,Textile
+KR-Site-232 (Manufacturing),KR,South Korea,3,3,4,3,4,1,2,3.0,3,KR-Site-232,Manufacturing
+TH-Site-233 (Manufacturing),TH,Thailand,4,3,5,4,5,3,3,3.0,5,TH-Site-233,Manufacturing
+NL-Site-234 (Manufacturing),NL,Unknown,3,3,4,4,4,1,3,4.0,1,NL-Site-234,Manufacturing
+VN-Site-235 (Manufacturing),VN,Vietnam,3,3,5,2,5,3,2,2.0,2,VN-Site-235,Manufacturing
+VN-Site-236 (Textile),VN,Vietnam,3,3,5,5,5,3,2,2.0,2,VN-Site-236,Textile
+VN-Site-237 (Manufacturing),VN,Vietnam,3,3,5,2,5,3,2,2.0,2,VN-Site-237,Manufacturing
+VN-Site-238 (Manufacturing),VN,Vietnam,3,3,5,2,5,3,2,2.0,2,VN-Site-238,Manufacturing
+CN-Site-239 (Leather),CN,China,3,1,5,3,5,2,3,3.0,1,CN-Site-239,Leather
+EG-Site-240 (Manufacturing),EG,Egypt,4,3,4,5,5,3,4,2.0,1,EG-Site-240,Manufacturing
+CN-Site-241 (Manufacturing),CN,China,3,2,5,3,5,2,2,2.0,2,CN-Site-241,Manufacturing
+CN-Site-242 (Footwear),CN,China,3,2,4,3,4,2,2,2.0,3,CN-Site-242,Footwear
+CN-Site-243 (Textile),CN,China,3,2,4,3,4,2,2,2.0,2,CN-Site-243,Textile
+PH-Site-244 (Textile),PH,Philippines,3,1,4,4,4,2,4,4.0,3,PH-Site-244,Textile
+AR-Site-245 (Footwear),AR,Unknown,4,2,4,5,5,3,5,4.0,1,AR-Site-245,Footwear
+KH-Site-246 (Manufacturing),KH,Cambodia,3,3,4,4,4,3,2,2.0,1,KH-Site-246,Manufacturing
+ZA-Site-247 (Manufacturing),ZA,South Africa,3,2,3,3,3,2,4,3.0,3,ZA-Site-247,Manufacturing
+CN-Site-248 (Footwear),CN,China,3,2,5,4,5,2,2,2.0,1,CN-Site-248,Footwear
+JP-Site-249 (Manufacturing),JP,Japan,3,3,5,3,5,1,2,2.0,3,JP-Site-249,Manufacturing
+ID-Site-250 (Manufacturing),ID,Indonesia,3,1,4,4,4,2,2,3.0,4,ID-Site-250,Manufacturing
+CN-Site-251 (Manufacturing),CN,China,3,2,4,4,4,2,2,2.0,3,CN-Site-251,Manufacturing
+VN-Site-252 (Manufacturing),VN,Vietnam,3,3,5,2,5,3,2,2.0,2,VN-Site-252,Manufacturing
+CN-Site-253 (Manufacturing),CN,China,2,2,4,2,4,2,2,2.0,1,CN-Site-253,Manufacturing
+VN-Site-254 (Manufacturing),VN,Vietnam,3,2,5,3,5,3,2,2.0,2,VN-Site-254,Manufacturing
+TW-Site-255 (Manufacturing),TW,Taiwan,3,2,4,4,4,1,0,3.0,2,TW-Site-255,Manufacturing
+MX-Site-256 (Textile),MX,Mexico,3,3,3,4,4,3,4,3.0,1,MX-Site-256,Textile
+VN-Site-257 (Manufacturing),VN,Vietnam,3,2,5,3,5,3,2,2.0,2,VN-Site-257,Manufacturing
+TW-Site-258 (Manufacturing),TW,Taiwan,3,2,4,4,4,1,0,4.0,2,TW-Site-258,Manufacturing
+TW-Site-259 (Textile),TW,Taiwan,3,1,4,4,4,1,0,5.0,2,TW-Site-259,Textile
+VN-Site-260 (Textile),VN,Vietnam,3,2,5,3,5,3,2,3.0,2,VN-Site-260,Textile
+ID-Site-261 (Manufacturing),ID,Indonesia,3,1,3,4,4,2,2,3.0,4,ID-Site-261,Manufacturing
+HN-Site-262 (Textile),HN,Honduras,3,1,5,3,5,4,4,3.0,1,HN-Site-262,Textile
+VN-Site-263 (Footwear),VN,Vietnam,3,1,5,2,5,3,2,3.0,3,VN-Site-263,Footwear
+CN-Site-264 (Leather),CN,China,3,2,4,3,4,2,2,2.0,4,CN-Site-264,Leather
+TH-Site-265 (Manufacturing),TH,Thailand,3,3,5,4,5,3,3,2.0,5,TH-Site-265,Manufacturing
+LK-Site-266 (Manufacturing),LK,Sri Lanka,3,2,4,4,4,3,3,3.0,3,LK-Site-266,Manufacturing
+IL-Site-267 (Manufacturing),IL,Unknown,3,4,3,5,5,1,1,,5,IL-Site-267,Manufacturing
+CN-Site-268 (Manufacturing),CN,China,3,3,4,4,4,2,2,2.0,3,CN-Site-268,Manufacturing
+VN-Site-269 (Manufacturing),VN,Vietnam,3,2,5,3,5,3,3,2.0,2,VN-Site-269,Manufacturing
+VN-Site-270 (Footwear),VN,Vietnam,3,1,5,3,5,3,2,3.0,3,VN-Site-270,Footwear
+SV-Site-271 (Manufacturing),SV,El Salvador,3,3,4,3,4,3,4,3.0,2,SV-Site-271,Manufacturing
+MD-Site-272 (Manufacturing),MD,Unknown,3,3,3,3,3,3,4,3.0,3,MD-Site-272,Manufacturing
+VN-Site-273 (Textile),VN,Vietnam,3,3,5,2,5,3,2,2.0,2,VN-Site-273,Textile
+ID-Site-274 (Manufacturing),ID,Indonesia,3,1,3,4,4,2,2,3.0,4,ID-Site-274,Manufacturing
+JO-Site-275 (Manufacturing),JO,Jordan,3,4,2,3,4,2,2,3.0,5,JO-Site-275,Manufacturing
+GE-Site-276 (Manufacturing),GE,Unknown,3,2,4,3,4,3,4,3.0,1,GE-Site-276,Manufacturing
+LK-Site-277 (Textile),LK,Sri Lanka,3,3,4,4,4,3,3,3.0,3,LK-Site-277,Textile
+KR-Site-278 (Manufacturing),KR,South Korea,3,3,4,3,4,1,2,3.0,3,KR-Site-278,Manufacturing
+VN-Site-279 (Manufacturing),VN,Vietnam,3,3,5,2,5,3,2,2.0,2,VN-Site-279,Manufacturing
+ID-Site-280 (Textile),ID,Indonesia,3,2,4,3,4,2,2,4.0,5,ID-Site-280,Textile
+CN-Site-281 (Footwear),CN,China,3,2,4,3,4,2,2,2.0,3,CN-Site-281,Footwear
+VN-Site-282 (Footwear),VN,Vietnam,4,3,5,5,5,3,2,3.0,2,VN-Site-282,Footwear
+CN-Site-283 (Manufacturing),CN,China,3,2,5,4,5,2,2,2.0,2,CN-Site-283,Manufacturing
+VN-Site-284 (Manufacturing),VN,Vietnam,3,3,5,2,5,3,2,2.0,2,VN-Site-284,Manufacturing
+US-Site-285 (Manufacturing),US,United States,3,1,5,3,5,1,4,3.0,1,US-Site-285,Manufacturing
+US-Site-286 (Manufacturing),US,United States,3,2,3,5,5,1,4,3.0,3,US-Site-286,Manufacturing
+ID-Site-287 (Manufacturing),ID,Indonesia,3,1,4,4,4,2,2,3.0,4,ID-Site-287,Manufacturing
+CN-Site-288 (Textile),CN,China,3,2,4,3,4,2,2,2.0,4,CN-Site-288,Textile
+US-Site-289 (Manufacturing),US,United States,3,1,5,3,5,1,4,4.0,1,US-Site-289,Manufacturing
+ID-Site-290 (Manufacturing),ID,Indonesia,3,2,5,4,5,2,2,3.0,4,ID-Site-290,Manufacturing
+EG-Site-291 (Manufacturing),EG,Egypt,3,3,3,4,4,3,1,4.0,5,EG-Site-291,Manufacturing
+CN-Site-292 (Textile),CN,China,3,4,4,4,4,2,2,2.0,3,CN-Site-292,Textile
+ID-Site-293 (Manufacturing),ID,Indonesia,3,2,4,3,4,2,2,3.0,4,ID-Site-293,Manufacturing
+CN-Site-294 (Manufacturing),CN,China,3,2,4,3,4,2,2,2.0,3,CN-Site-294,Manufacturing
+VN-Site-295 (Manufacturing),VN,Vietnam,3,3,5,2,5,3,2,2.0,2,VN-Site-295,Manufacturing
+VN-Site-296 (Manufacturing),VN,Vietnam,3,3,5,4,5,3,2,2.0,5,VN-Site-296,Manufacturing
+CN-Site-297 (Textile),CN,China,3,2,5,3,5,2,2,2.0,2,CN-Site-297,Textile
+CN-Site-298 (Leather),CN,China,3,2,4,4,4,2,2,2.0,4,CN-Site-298,Leather
+TH-Site-299 (Manufacturing),TH,Thailand,3,4,4,3,4,3,3,3.0,5,TH-Site-299,Manufacturing
+PK-Site-300 (Manufacturing),PK,Pakistan,3,4,4,4,4,3,3,2.0,5,PK-Site-300,Manufacturing
+CN-Site-301 (Textile),CN,China,3,1,5,3,5,2,2,2.0,1,CN-Site-301,Textile
+TW-Site-302 (Manufacturing),TW,Taiwan,3,2,4,4,4,1,0,5.0,2,TW-Site-302,Manufacturing
+CN-Site-303 (Manufacturing),CN,China,3,2,4,3,4,2,2,2.0,4,CN-Site-303,Manufacturing
+LK-Site-304 (Manufacturing),LK,Sri Lanka,3,2,5,4,5,3,3,3.0,3,LK-Site-304,Manufacturing
+KR-Site-305 (Manufacturing),KR,South Korea,3,3,5,3,5,1,2,3.0,1,KR-Site-305,Manufacturing
+VN-Site-306 (Packaging),VN,Vietnam,3,3,5,2,5,3,2,2.0,2,VN-Site-306,Packaging
+AR-Site-307 (Manufacturing),AR,Unknown,4,2,4,4,4,3,5,3.0,1,AR-Site-307,Manufacturing
+CN-Site-308 (Textile),CN,China,3,2,4,3,4,2,2,2.0,4,CN-Site-308,Textile
+CN-Site-309 (Textile),CN,China,3,3,4,3,4,2,2,2.0,4,CN-Site-309,Textile
+VN-Site-310 (Manufacturing),VN,Vietnam,3,2,5,3,5,3,2,2.0,2,VN-Site-310,Manufacturing
+CN-Site-311 (Textile),CN,China,3,2,5,3,5,2,2,2.0,5,CN-Site-311,Textile
+LK-Site-312 (Manufacturing),LK,Sri Lanka,3,2,4,4,4,3,3,3.0,3,LK-Site-312,Manufacturing
+VN-Site-313 (Textile),VN,Vietnam,3,3,5,2,5,3,2,2.0,2,VN-Site-313,Textile
+TW-Site-314 (Manufacturing),TW,Taiwan,3,2,4,4,4,1,0,3.0,2,TW-Site-314,Manufacturing
+AR-Site-315 (Manufacturing),AR,Unknown,4,2,4,5,5,3,5,4.0,1,AR-Site-315,Manufacturing
+VN-Site-316 (Manufacturing),VN,Vietnam,3,3,5,2,5,3,2,2.0,2,VN-Site-316,Manufacturing
+TW-Site-317 (Manufacturing),TW,Taiwan,3,2,4,4,4,1,0,4.0,2,TW-Site-317,Manufacturing
+VN-Site-318 (Manufacturing),VN,Vietnam,3,2,5,3,5,3,2,3.0,3,VN-Site-318,Manufacturing
+MY-Site-319 (Textile),MY,Malaysia,3,3,4,3,4,2,4,4.0,1,MY-Site-319,Textile
+CN-Site-320 (Manufacturing),CN,China,3,2,5,3,5,2,2,2.0,2,CN-Site-320,Manufacturing
+ID-Site-321 (Textile),ID,Indonesia,3,1,5,4,5,2,2,4.0,4,ID-Site-321,Textile
+CN-Site-322 (Footwear),CN,China,3,2,4,3,4,2,2,2.0,4,CN-Site-322,Footwear
+JO-Site-323 (Textile),JO,Jordan,3,4,1,4,4,2,2,3.0,0,JO-Site-323,Textile
+TH-Site-324 (Manufacturing),TH,Thailand,3,4,4,4,4,3,3,2.0,5,TH-Site-324,Manufacturing
+ID-Site-325 (Manufacturing),ID,Indonesia,3,1,5,4,5,2,2,4.0,4,ID-Site-325,Manufacturing
+CN-Site-326 (Manufacturing),CN,China,3,3,4,4,4,2,2,2.0,3,CN-Site-326,Manufacturing
+TH-Site-327 (Textile),TH,Thailand,3,3,5,4,5,3,3,2.0,4,TH-Site-327,Textile
+CN-Site-328 (Footwear),CN,China,3,2,5,3,5,2,2,2.0,1,CN-Site-328,Footwear
+IT-Site-329 (Footwear),IT,Italy,3,3,2,3,3,2,4,3.0,5,IT-Site-329,Footwear
+CN-Site-330 (Footwear),CN,China,3,2,4,3,4,2,2,2.0,2,CN-Site-330,Footwear
+TH-Site-331 (Manufacturing),TH,Thailand,3,3,5,4,5,3,3,2.0,4,TH-Site-331,Manufacturing
+CN-Site-332 (Manufacturing),CN,China,3,2,5,3,5,2,2,2.0,5,CN-Site-332,Manufacturing
+CN-Site-333 (Manufacturing),CN,China,3,2,5,3,5,2,2,2.0,1,CN-Site-333,Manufacturing
+VN-Site-334 (Manufacturing),VN,Vietnam,3,3,5,4,5,3,2,2.0,5,VN-Site-334,Manufacturing
+CN-Site-335 (Textile),CN,China,3,2,4,4,4,2,2,2.0,1,CN-Site-335,Textile
+HR-Site-336 (Manufacturing),HR,Unknown,2,2,2,3,3,1,2,2.0,1,HR-Site-336,Manufacturing
+TH-Site-337 (Textile),TH,Thailand,4,3,5,5,5,3,3,3.0,5,TH-Site-337,Textile
+ID-Site-338 (Manufacturing),ID,Indonesia,3,2,5,4,5,2,2,4.0,4,ID-Site-338,Manufacturing
+KR-Site-339 (Chemical),KR,South Korea,3,3,5,3,5,1,2,2.0,1,KR-Site-339,Chemical
+IN-Site-340 (Textile),IN,India,3,3,4,3,4,3,3,3.0,4,IN-Site-340,Textile
+TH-Site-341 (Textile),TH,Thailand,3,3,5,3,5,3,3,3.0,5,TH-Site-341,Textile
+LK-Site-342 (Textile),LK,Sri Lanka,3,2,4,4,4,3,3,3.0,3,LK-Site-342,Textile
+CN-Site-343 (Textile),CN,China,3,2,5,4,5,2,2,2.0,2,CN-Site-343,Textile
+KR-Site-344 (Chemical),KR,South Korea,3,3,4,3,4,1,2,2.0,3,KR-Site-344,Chemical
+BR-Site-345 (Footwear),BR,Brazil,3,4,4,3,4,3,3,3.0,3,BR-Site-345,Footwear
+IT-Site-346 (Manufacturing),IT,Italy,3,2,5,3,5,2,4,4.0,2,IT-Site-346,Manufacturing
+VN-Site-347 (Textile),VN,Vietnam,3,3,5,3,5,3,2,2.0,5,VN-Site-347,Textile
+VN-Site-348 (Manufacturing),VN,Vietnam,3,3,5,2,5,3,2,2.0,2,VN-Site-348,Manufacturing
+ID-Site-349 (Manufacturing),ID,Indonesia,3,1,3,4,4,2,2,3.0,4,ID-Site-349,Manufacturing
+VN-Site-350 (Manufacturing),VN,Vietnam,3,3,5,2,5,3,2,2.0,2,VN-Site-350,Manufacturing
+VN-Site-351 (Manufacturing),VN,Vietnam,3,2,5,4,5,3,2,3.0,2,VN-Site-351,Manufacturing
+US-Site-352 (Manufacturing),US,United States,3,4,3,3,4,1,4,4.0,5,US-Site-352,Manufacturing
+VN-Site-353 (Plastics),VN,Vietnam,3,3,5,2,5,3,2,2.0,2,VN-Site-353,Plastics
+IT-Site-354 (Manufacturing),IT,Italy,3,3,3,3,3,2,4,4.0,3,IT-Site-354,Manufacturing
+CN-Site-355 (Manufacturing),CN,China,2,1,5,2,5,2,2,2.0,1,CN-Site-355,Manufacturing
+VN-Site-356 (Textile),VN,Vietnam,3,2,5,3,5,3,2,2.0,2,VN-Site-356,Textile
+CN-Site-357 (Manufacturing),CN,China,3,3,5,4,5,2,2,2.0,1,CN-Site-357,Manufacturing
+CN-Site-358 (Textile),CN,China,3,2,4,3,4,2,2,2.0,4,CN-Site-358,Textile
+US-Site-359 (Manufacturing),US,United States,3,2,3,3,3,1,4,3.0,5,US-Site-359,Manufacturing
+CN-Site-360 (Textile),CN,China,3,3,5,4,5,2,2,2.0,5,CN-Site-360,Textile
+TW-Site-361 (Manufacturing),TW,Taiwan,3,2,4,4,4,1,0,3.0,2,TW-Site-361,Manufacturing
+CN-Site-362 (Manufacturing),CN,China,3,2,5,4,5,2,2,2.0,1,CN-Site-362,Manufacturing
+TW-Site-363 (Manufacturing),TW,Taiwan,3,1,4,5,5,1,0,3.0,2,TW-Site-363,Manufacturing
+TH-Site-364 (Manufacturing),TH,Thailand,4,4,4,4,4,3,3,3.0,5,TH-Site-364,Manufacturing
+CN-Site-365 (Manufacturing),CN,China,3,2,4,3,4,2,2,2.0,3,CN-Site-365,Manufacturing
+CN-Site-366 (Manufacturing),CN,China,3,2,5,4,5,2,2,2.0,3,CN-Site-366,Manufacturing
+US-Site-367 (Textile),US,United States,3,2,3,3,3,1,4,4.0,4,US-Site-367,Textile
+CN-Site-368 (Footwear),CN,China,3,1,5,3,5,2,2,2.0,2,CN-Site-368,Footwear
+CN-Site-369 (Manufacturing),CN,China,3,2,4,3,4,2,2,2.0,4,CN-Site-369,Manufacturing
+TW-Site-370 (Manufacturing),TW,Taiwan,3,1,4,5,5,1,0,3.0,2,TW-Site-370,Manufacturing
+VN-Site-371 (Textile),VN,Vietnam,3,3,5,3,5,3,2,2.0,2,VN-Site-371,Textile
+VN-Site-372 (Manufacturing),VN,Vietnam,3,3,5,2,5,3,2,2.0,2,VN-Site-372,Manufacturing
+CN-Site-373 (Textile),CN,China,2,2,3,3,3,2,2,2.0,3,CN-Site-373,Textile
+BR-Site-374 (Manufacturing),BR,Brazil,4,2,5,4,5,3,3,4.0,1,BR-Site-374,Manufacturing
+TH-Site-375 (Textile),TH,Thailand,3,3,4,3,4,3,3,2.0,4,TH-Site-375,Textile
+US-Site-376 (Manufacturing),US,United States,3,2,3,4,4,1,4,4.0,1,US-Site-376,Manufacturing
+ID-Site-377 (Manufacturing),ID,Indonesia,3,2,4,3,4,2,2,3.0,4,ID-Site-377,Manufacturing
+LK-Site-378 (Textile),LK,Sri Lanka,3,2,4,4,4,3,3,3.0,3,LK-Site-378,Textile
+BR-Site-379 (Manufacturing),BR,Brazil,4,4,4,3,4,3,3,4.0,1,BR-Site-379,Manufacturing
+VN-Site-380 (Textile),VN,Vietnam,3,3,5,2,5,3,2,2.0,2,VN-Site-380,Textile
+US-Site-381 (Manufacturing),US,United States,3,4,3,3,4,1,4,4.0,4,US-Site-381,Manufacturing
+VN-Site-382 (Textile),VN,Vietnam,3,2,5,3,5,3,2,2.0,2,VN-Site-382,Textile
+IT-Site-383 (Manufacturing),IT,Italy,3,3,3,3,3,2,4,3.0,5,IT-Site-383,Manufacturing
+VN-Site-384 (Manufacturing),VN,Vietnam,3,3,5,3,5,3,2,2.0,5,VN-Site-384,Manufacturing
+VN-Site-385 (Manufacturing),VN,Vietnam,3,2,5,3,5,3,2,2.0,2,VN-Site-385,Manufacturing
+CN-Site-386 (Manufacturing),CN,China,3,2,5,3,5,2,2,2.0,5,CN-Site-386,Manufacturing
+VN-Site-387 (Manufacturing),VN,Vietnam,3,2,5,3,5,3,2,3.0,2,VN-Site-387,Manufacturing
+IT-Site-388 (Manufacturing),IT,Italy,3,3,3,3,3,2,4,3.0,5,IT-Site-388,Manufacturing
+CN-Site-389 (Manufacturing),CN,China,3,2,5,4,5,2,2,2.0,1,CN-Site-389,Manufacturing
+VN-Site-390 (Textile),VN,Vietnam,3,2,4,3,4,3,2,3.0,3,VN-Site-390,Textile
+VN-Site-391 (Textile),VN,Vietnam,3,3,5,2,5,3,2,2.0,2,VN-Site-391,Textile
+JP-Site-392 (Manufacturing),JP,Japan,3,3,4,4,4,1,2,2.0,2,JP-Site-392,Manufacturing
+VN-Site-393 (Manufacturing),VN,Vietnam,3,3,5,5,5,3,2,2.0,2,VN-Site-393,Manufacturing
+VN-Site-394 (Manufacturing),VN,Vietnam,3,2,5,3,5,3,2,3.0,2,VN-Site-394,Manufacturing
+VN-Site-395 (Manufacturing),VN,Vietnam,3,3,5,2,5,3,2,2.0,2,VN-Site-395,Manufacturing
+TW-Site-396 (Manufacturing),TW,Taiwan,3,1,4,5,5,1,0,3.0,2,TW-Site-396,Manufacturing
+IN-Site-397 (Footwear),IN,India,3,4,4,3,4,3,3,3.0,5,IN-Site-397,Footwear
+BR-Site-398 (Footwear),BR,Brazil,3,2,5,4,5,3,3,3.0,1,BR-Site-398,Footwear
+CN-Site-399 (Textile),CN,China,3,2,5,3,5,2,2,2.0,5,CN-Site-399,Textile
+AR-Site-400 (Manufacturing),AR,Unknown,4,4,3,3,4,3,5,3.0,5,AR-Site-400,Manufacturing
+US-Site-401 (Manufacturing),US,United States,3,3,5,3,5,1,4,4.0,1,US-Site-401,Manufacturing
+US-Site-402 (Manufacturing),US,United States,3,2,3,3,3,1,4,4.0,2,US-Site-402,Manufacturing
+CN-Site-403 (Footwear),CN,China,3,2,4,4,4,2,2,2.0,1,CN-Site-403,Footwear
+PK-Site-404 (Textile),PK,Pakistan,3,4,4,4,4,3,3,2.0,5,PK-Site-404,Textile
+VN-Site-405 (Manufacturing),VN,Vietnam,3,3,5,4,5,3,2,2.0,5,VN-Site-405,Manufacturing
+CN-Site-406 (Manufacturing),CN,China,3,2,5,3,5,2,2,2.0,2,CN-Site-406,Manufacturing
+KH-Site-407 (Textile),KH,Cambodia,3,3,5,4,5,3,2,3.0,2,KH-Site-407,Textile
+ID-Site-408 (Footwear),ID,Indonesia,3,2,4,3,4,2,2,3.0,5,ID-Site-408,Footwear
+CN-Site-409 (Footwear),CN,China,3,1,5,4,5,2,2,2.0,4,CN-Site-409,Footwear
+KR-Site-410 (Manufacturing),KR,South Korea,3,3,5,3,5,1,2,3.0,1,KR-Site-410,Manufacturing
+CN-Site-411 (Textile),CN,China,3,3,5,3,5,2,2,2.0,3,CN-Site-411,Textile
+CN-Site-412 (Manufacturing),CN,China,3,2,5,4,5,2,2,2.0,1,CN-Site-412,Manufacturing
+CN-Site-413 (Manufacturing),CN,China,3,2,4,3,4,2,2,2.0,2,CN-Site-413,Manufacturing
+SV-Site-414 (Manufacturing),SV,El Salvador,3,2,5,3,5,3,4,3.0,2,SV-Site-414,Manufacturing
+VN-Site-415 (Footwear),VN,Vietnam,3,2,5,3,5,3,2,3.0,2,VN-Site-415,Footwear
+VN-Site-416 (Footwear),VN,Vietnam,3,2,5,4,5,3,2,3.0,5,VN-Site-416,Footwear
+CN-Site-417 (Manufacturing),CN,China,3,2,4,3,4,2,2,2.0,4,CN-Site-417,Manufacturing
+VN-Site-418 (Manufacturing),VN,Vietnam,3,3,5,3,5,3,2,2.0,2,VN-Site-418,Manufacturing
+BR-Site-419 (Manufacturing),BR,Brazil,3,4,3,4,4,3,3,3.0,3,BR-Site-419,Manufacturing
+ID-Site-420 (Manufacturing),ID,Indonesia,3,1,5,4,5,2,2,4.0,4,ID-Site-420,Manufacturing
+GT-Site-421 (Manufacturing),GT,Guatemala,3,3,3,3,3,4,3,3.0,1,GT-Site-421,Manufacturing
+ID-Site-422 (Manufacturing),ID,Indonesia,3,2,5,4,5,2,2,3.0,4,ID-Site-422,Manufacturing
+VN-Site-423 (Textile),VN,Vietnam,3,2,5,4,5,3,2,3.0,2,VN-Site-423,Textile
+VN-Site-424 (Manufacturing),VN,Vietnam,3,3,5,2,5,3,2,2.0,2,VN-Site-424,Manufacturing
+VN-Site-425 (Textile),VN,Vietnam,4,3,5,5,5,3,2,3.0,2,VN-Site-425,Textile
+CN-Site-426 (Manufacturing),CN,China,3,2,5,4,5,2,2,2.0,1,CN-Site-426,Manufacturing
+CN-Site-427 (Manufacturing),CN,China,3,2,5,3,5,2,2,2.0,5,CN-Site-427,Manufacturing
+MY-Site-428 (Textile),MY,Malaysia,3,2,4,3,4,2,4,5.0,1,MY-Site-428,Textile
+ID-Site-429 (Manufacturing),ID,Indonesia,3,1,5,4,5,2,2,4.0,4,ID-Site-429,Manufacturing
+VN-Site-430 (Manufacturing),VN,Vietnam,3,3,5,5,5,3,2,2.0,2,VN-Site-430,Manufacturing
+NI-Site-431 (Manufacturing),NI,Nicaragua,3,2,4,3,4,4,4,3.0,1,NI-Site-431,Manufacturing
+CN-Site-432 (Textile),CN,China,3,2,5,3,5,2,2,2.0,5,CN-Site-432,Textile
+CN-Site-433 (Manufacturing),CN,China,3,2,5,4,5,2,2,2.0,1,CN-Site-433,Manufacturing
+BR-Site-434 (Manufacturing),BR,Brazil,3,4,4,3,4,3,3,3.0,1,BR-Site-434,Manufacturing
+TW-Site-435 (Manufacturing),TW,Taiwan,3,2,4,4,4,1,0,3.0,2,TW-Site-435,Manufacturing
+VN-Site-436 (Manufacturing),VN,Vietnam,3,3,5,2,5,3,2,2.0,2,VN-Site-436,Manufacturing
+CN-Site-437 (Manufacturing),CN,China,3,2,5,3,5,2,2,2.0,5,CN-Site-437,Manufacturing
+LK-Site-438 (Manufacturing),LK,Sri Lanka,3,2,4,4,4,3,3,3.0,3,LK-Site-438,Manufacturing
+VN-Site-439 (Textile),VN,Vietnam,4,3,5,5,5,3,2,3.0,2,VN-Site-439,Textile
+SV-Site-440 (Manufacturing),SV,El Salvador,3,2,5,3,5,3,4,3.0,2,SV-Site-440,Manufacturing
+GE-Site-441 (Textile),GE,Unknown,3,2,4,3,4,3,4,1.0,1,GE-Site-441,Textile
+BR-Site-442 (Manufacturing),BR,Brazil,3,1,4,4,4,3,3,4.0,1,BR-Site-442,Manufacturing
+US-Site-443 (Manufacturing),US,United States,3,1,4,3,4,1,4,4.0,1,US-Site-443,Manufacturing
+CN-Site-444 (Manufacturing),CN,China,3,2,4,3,4,2,2,2.0,4,CN-Site-444,Manufacturing
+ID-Site-445 (Manufacturing),ID,Indonesia,3,2,4,3,4,2,2,3.0,5,ID-Site-445,Manufacturing
+CN-Site-446 (Manufacturing),CN,China,3,2,4,4,4,2,2,2.0,4,CN-Site-446,Manufacturing
+CN-Site-447 (Manufacturing),CN,China,2,1,4,3,4,2,2,2.0,3,CN-Site-447,Manufacturing
+AR-Site-448 (Manufacturing),AR,Unknown,4,2,3,5,5,3,5,4.0,1,AR-Site-448,Manufacturing
+VN-Site-449 (Manufacturing),VN,Vietnam,3,2,5,3,5,3,2,3.0,2,VN-Site-449,Manufacturing
+VN-Site-450 (Manufacturing),VN,Vietnam,3,3,5,3,5,3,2,2.0,5,VN-Site-450,Manufacturing
+BR-Site-451 (Manufacturing),BR,Brazil,4,4,4,5,5,3,3,3.0,1,BR-Site-451,Manufacturing
+FR-Site-452 (Manufacturing),FR,Unknown,3,2,4,3,4,1,3,3.0,2,FR-Site-452,Manufacturing
+TW-Site-453 (Manufacturing),TW,Taiwan,3,1,4,5,5,1,0,5.0,2,TW-Site-453,Manufacturing
+PK-Site-454 (Textile),PK,Pakistan,3,3,4,5,5,3,3,2.0,5,PK-Site-454,Textile
+CN-Site-455 (Manufacturing),CN,China,3,3,5,3,5,2,2,2.0,3,CN-Site-455,Manufacturing
+EG-Site-456 (Textile),EG,Egypt,3,4,3,4,4,3,4,2.0,5,EG-Site-456,Textile
+TH-Site-457 (Textile),TH,Thailand,3,3,5,4,5,3,3,2.0,4,TH-Site-457,Textile
+KR-Site-458 (Textile),KR,South Korea,3,3,4,3,4,1,2,3.0,3,KR-Site-458,Textile
+ID-Site-459 (Footwear),ID,Indonesia,3,2,5,2,5,2,2,4.0,5,ID-Site-459,Footwear
+VN-Site-460 (Manufacturing),VN,Vietnam,3,3,5,2,5,3,2,3.0,2,VN-Site-460,Manufacturing
+CN-Site-461 (Textile),CN,China,3,4,4,4,4,2,2,2.0,5,CN-Site-461,Textile
+CN-Site-462 (Textile),CN,China,3,2,5,3,5,2,2,2.0,2,CN-Site-462,Textile
+BR-Site-463 (Manufacturing),BR,Brazil,3,2,5,4,5,3,3,3.0,1,BR-Site-463,Manufacturing
+MY-Site-464 (Textile),MY,Malaysia,3,2,4,3,4,2,4,5.0,1,MY-Site-464,Textile
+US-Site-465 (Manufacturing),US,United States,3,2,4,3,4,1,4,4.0,3,US-Site-465,Manufacturing
+CN-Site-466 (Manufacturing),CN,China,3,2,5,4,5,2,2,2.0,1,CN-Site-466,Manufacturing
+VN-Site-467 (Manufacturing),VN,Vietnam,3,2,5,3,5,3,2,3.0,2,VN-Site-467,Manufacturing
+CA-Site-468 (Textile),CA,Unknown,3,1,4,3,4,1,5,4.0,2,CA-Site-468,Textile
+KH-Site-469 (Manufacturing),KH,Cambodia,3,3,5,4,5,3,2,2.0,2,KH-Site-469,Manufacturing
+VN-Site-470 (Textile),VN,Vietnam,3,1,5,3,5,3,2,3.0,2,VN-Site-470,Textile
+VN-Site-471 (Textile),VN,Vietnam,3,3,5,3,5,3,2,2.0,2,VN-Site-471,Textile
+KH-Site-472 (Leather),KH,Cambodia,3,3,5,4,5,3,2,3.0,1,KH-Site-472,Leather
+VN-Site-473 (Manufacturing),VN,Vietnam,3,3,5,3,5,3,2,2.0,5,VN-Site-473,Manufacturing
+US-Site-474 (Manufacturing),US,United States,3,2,5,3,5,1,4,4.0,3,US-Site-474,Manufacturing
+KH-Site-475 (Textile),KH,Cambodia,3,3,5,4,5,3,2,3.0,2,KH-Site-475,Textile
+TW-Site-476 (Manufacturing),TW,Taiwan,3,2,4,4,4,1,0,4.0,2,TW-Site-476,Manufacturing
+CN-Site-477 (Footwear),CN,China,3,2,5,3,5,2,2,2.0,1,CN-Site-477,Footwear
+CN-Site-478 (Manufacturing),CN,China,3,3,5,4,5,2,2,2.0,4,CN-Site-478,Manufacturing
+ID-Site-479 (Manufacturing),ID,Indonesia,3,2,4,3,4,2,2,4.0,5,ID-Site-479,Manufacturing
+ID-Site-480 (Manufacturing),ID,Indonesia,3,1,3,4,4,2,2,3.0,4,ID-Site-480,Manufacturing
+CN-Site-481 (Footwear),CN,China,2,1,4,3,4,2,2,2.0,2,CN-Site-481,Footwear
+LK-Site-482 (Textile),LK,Sri Lanka,3,3,4,4,4,3,3,3.0,3,LK-Site-482,Textile
+CN-Site-483 (Textile),CN,China,3,2,5,4,5,2,2,2.0,1,CN-Site-483,Textile
+CN-Site-484 (Footwear),CN,China,3,3,4,3,4,2,2,2.0,5,CN-Site-484,Footwear
+JP-Site-485 (Manufacturing),JP,Japan,3,3,4,3,4,1,2,2.0,2,JP-Site-485,Manufacturing
+HK-Site-486 (Manufacturing),HK,Unknown,3,2,5,3,5,1,2,2.0,2,HK-Site-486,Manufacturing
+JP-Site-487 (Manufacturing),JP,Japan,3,2,5,4,5,1,2,2.0,2,JP-Site-487,Manufacturing
+VN-Site-488 (Manufacturing),VN,Vietnam,3,2,5,4,5,3,2,3.0,2,VN-Site-488,Manufacturing
+LK-Site-489 (Textile),LK,Sri Lanka,3,2,4,4,4,3,3,3.0,3,LK-Site-489,Textile
+VN-Site-490 (Footwear),VN,Vietnam,3,3,5,2,5,3,2,2.0,2,VN-Site-490,Footwear
+JP-Site-491 (Manufacturing),JP,Japan,3,3,4,4,4,1,2,2.0,2,JP-Site-491,Manufacturing
+CN-Site-492 (Manufacturing),CN,China,3,2,5,4,5,2,2,2.0,1,CN-Site-492,Manufacturing
+VN-Site-493 (Manufacturing),VN,Vietnam,3,3,5,2,5,3,2,2.0,2,VN-Site-493,Manufacturing
+IT-Site-494 (Manufacturing),IT,Italy,4,3,4,4,4,2,4,4.0,2,IT-Site-494,Manufacturing
+CN-Site-495 (Footwear),CN,China,3,2,5,4,5,2,2,2.0,1,CN-Site-495,Footwear
+VN-Site-496 (Textile),VN,Vietnam,3,3,5,2,5,3,2,2.0,2,VN-Site-496,Textile
+BR-Site-497 (Plastics),BR,Brazil,4,2,5,4,5,3,3,4.0,1,BR-Site-497,Plastics
+CN-Site-498 (Textile),CN,China,3,2,5,4,5,2,2,2.0,2,CN-Site-498,Textile
+LK-Site-499 (Manufacturing),LK,Sri Lanka,3,2,4,4,4,3,3,3.0,3,LK-Site-499,Manufacturing
+VN-Site-500 (Manufacturing),VN,Vietnam,3,3,5,4,5,3,2,2.0,5,VN-Site-500,Manufacturing
+LK-Site-501 (Textile),LK,Sri Lanka,3,2,4,4,4,3,3,3.0,3,LK-Site-501,Textile
+US-Site-502 (Textile),US,United States,3,4,3,4,4,1,4,4.0,2,US-Site-502,Textile
+VN-Site-503 (Textile),VN,Vietnam,3,3,5,2,5,3,2,2.0,2,VN-Site-503,Textile
+VN-Site-504 (Manufacturing),VN,Vietnam,3,2,5,4,5,3,2,3.0,2,VN-Site-504,Manufacturing
+LT-Site-505 (Manufacturing),LT,Unknown,2,2,3,3,3,2,2,2.0,3,LT-Site-505,Manufacturing
+IT-Site-506 (Manufacturing),IT,Italy,3,2,5,3,5,2,4,4.0,2,IT-Site-506,Manufacturing
+BA-Site-507 (Manufacturing),BA,Unknown,3,2,4,3,4,3,5,2.0,1,BA-Site-507,Manufacturing
+LK-Site-508 (Manufacturing),LK,Sri Lanka,3,2,4,4,4,3,3,3.0,3,LK-Site-508,Manufacturing
+CN-Site-509 (Manufacturing),CN,China,3,3,4,3,4,2,2,2.0,5,CN-Site-509,Manufacturing
+VN-Site-510 (Manufacturing),VN,Vietnam,3,3,5,3,5,3,2,2.0,2,VN-Site-510,Manufacturing
+GT-Site-511 (Manufacturing),GT,Guatemala,3,2,4,3,4,4,3,1.0,2,GT-Site-511,Manufacturing
+VN-Site-512 (Textile),VN,Vietnam,3,3,5,4,5,3,2,3.0,2,VN-Site-512,Textile
+VN-Site-513 (Manufacturing),VN,Vietnam,3,2,4,3,4,3,2,3.0,3,VN-Site-513,Manufacturing
+VN-Site-514 (Textile),VN,Vietnam,3,2,5,3,5,3,2,3.0,1,VN-Site-514,Textile
+SV-Site-515 (Textile),SV,El Salvador,3,2,5,3,5,3,4,3.0,4,SV-Site-515,Textile
+TW-Site-516 (Manufacturing),TW,Taiwan,3,1,4,5,5,1,0,3.0,2,TW-Site-516,Manufacturing
+KH-Site-517 (Textile),KH,Cambodia,3,3,4,3,4,3,2,3.0,2,KH-Site-517,Textile
+VN-Site-518 (Manufacturing),VN,Vietnam,3,2,5,4,5,3,2,3.0,2,VN-Site-518,Manufacturing
+CN-Site-519 (Manufacturing),CN,China,3,2,5,3,5,2,2,2.0,5,CN-Site-519,Manufacturing
+VN-Site-520 (Manufacturing),VN,Vietnam,3,3,5,4,5,3,2,2.0,5,VN-Site-520,Manufacturing
+TH-Site-521 (Textile),TH,Thailand,3,3,5,4,5,3,3,2.0,4,TH-Site-521,Textile
+VN-Site-522 (Footwear),VN,Vietnam,3,1,5,2,5,3,2,3.0,3,VN-Site-522,Footwear
+BR-Site-523 (Footwear),BR,Brazil,3,4,4,3,4,3,3,3.0,2,BR-Site-523,Footwear
+JO-Site-524 (Textile),JO,Jordan,3,5,2,3,5,2,2,2.0,5,JO-Site-524,Textile
+CN-Site-525 (Packaging),CN,China,3,2,5,4,5,2,2,2.0,3,CN-Site-525,Packaging
+ID-Site-526 (Manufacturing),ID,Indonesia,3,2,4,3,4,2,2,3.0,5,ID-Site-526,Manufacturing
+CN-Site-527 (Footwear),CN,China,3,3,5,3,5,2,2,3.0,4,CN-Site-527,Footwear
+CN-Site-528 (Manufacturing),CN,China,3,2,5,3,5,2,2,2.0,1,CN-Site-528,Manufacturing
+VN-Site-529 (Manufacturing),VN,Vietnam,3,3,5,2,5,3,2,2.0,2,VN-Site-529,Manufacturing
+TW-Site-530 (Manufacturing),TW,Taiwan,3,2,4,4,4,1,0,4.0,2,TW-Site-530,Manufacturing
+MX-Site-531 (Textile),MX,Mexico,3,2,3,4,4,3,4,4.0,1,MX-Site-531,Textile
+TH-Site-532 (Textile),TH,Thailand,3,3,5,3,5,3,3,2.0,3,TH-Site-532,Textile
+TH-Site-533 (Textile),TH,Thailand,3,3,5,4,5,3,3,2.0,4,TH-Site-533,Textile
+CN-Site-534 (Manufacturing),CN,China,3,2,5,3,5,2,2,2.0,5,CN-Site-534,Manufacturing
+TW-Site-535 (Manufacturing),TW,Taiwan,3,1,4,4,4,1,0,5.0,2,TW-Site-535,Manufacturing
+ID-Site-536 (Manufacturing),ID,Indonesia,3,2,4,3,4,2,2,4.0,5,ID-Site-536,Manufacturing
+CN-Site-537 (Textile),CN,China,3,2,5,4,5,2,2,2.0,1,CN-Site-537,Textile
+KR-Site-538 (Manufacturing),KR,South Korea,3,3,4,3,4,1,2,2.0,3,KR-Site-538,Manufacturing
+GB-Site-539 (Textile),GB,United Kingdom,3,3,4,3,4,1,3,4.0,4,GB-Site-539,Textile
+US-Site-540 (Textile),US,United States,3,1,4,3,4,1,4,3.0,1,US-Site-540,Textile
+MX-Site-541 (Manufacturing),MX,Mexico,4,3,4,5,5,3,4,2.0,4,MX-Site-541,Manufacturing
+VN-Site-542 (Manufacturing),VN,Vietnam,3,2,5,3,5,3,2,3.0,2,VN-Site-542,Manufacturing
+JP-Site-543 (Manufacturing),JP,Japan,3,3,4,4,4,1,2,2.0,2,JP-Site-543,Manufacturing
+GE-Site-544 (Textile),GE,Unknown,3,3,4,2,4,3,4,3.0,2,GE-Site-544,Textile
+KH-Site-545 (Textile),KH,Cambodia,3,3,5,4,5,3,2,3.0,2,KH-Site-545,Textile
+MX-Site-546 (Manufacturing),MX,Mexico,4,4,4,5,5,3,4,4.0,5,MX-Site-546,Manufacturing
+TW-Site-547 (Manufacturing),TW,Taiwan,3,2,4,4,4,1,0,4.0,2,TW-Site-547,Manufacturing
+CN-Site-548 (Manufacturing),CN,China,3,2,5,4,5,2,2,2.0,1,CN-Site-548,Manufacturing
+CN-Site-549 (Manufacturing),CN,China,3,2,5,4,5,2,2,2.0,1,CN-Site-549,Manufacturing
+JO-Site-550 (Textile),JO,Jordan,3,4,4,3,4,2,2,2.0,4,JO-Site-550,Textile
+IN-Site-551 (Manufacturing),IN,India,3,3,3,4,4,3,3,3.0,5,IN-Site-551,Manufacturing
+CN-Site-552 (Manufacturing),CN,China,3,3,3,3,3,2,2,2.0,5,CN-Site-552,Manufacturing
+MY-Site-553 (Textile),MY,Malaysia,3,2,4,3,4,2,4,5.0,1,MY-Site-553,Textile
+CN-Site-554 (Manufacturing),CN,China,3,2,4,3,4,2,2,2.0,4,CN-Site-554,Manufacturing
+IT-Site-555 (Manufacturing),IT,Italy,3,3,4,4,4,2,4,3.0,3,IT-Site-555,Manufacturing
+KR-Site-556 (Textile),KR,South Korea,3,3,4,3,4,1,2,3.0,3,KR-Site-556,Textile
+CN-Site-557 (Footwear),CN,China,3,3,5,3,5,2,2,2.0,3,CN-Site-557,Footwear
+VN-Site-558 (Manufacturing),VN,Vietnam,3,3,5,4,5,3,2,2.0,5,VN-Site-558,Manufacturing
+CN-Site-559 (Manufacturing),CN,China,3,3,5,3,5,2,2,2.0,3,CN-Site-559,Manufacturing
+IT-Site-560 (Manufacturing),IT,Italy,3,2,4,3,4,2,4,3.0,1,IT-Site-560,Manufacturing
+CN-Site-561 (Manufacturing),CN,China,3,3,4,3,4,2,2,2.0,5,CN-Site-561,Manufacturing
+ID-Site-562 (Manufacturing),ID,Indonesia,3,2,4,3,4,2,2,4.0,5,ID-Site-562,Manufacturing
+VN-Site-563 (Manufacturing),VN,Vietnam,3,3,5,2,5,3,2,2.0,2,VN-Site-563,Manufacturing
+GT-Site-564 (Manufacturing),GT,Guatemala,3,2,4,3,4,4,3,3.0,2,GT-Site-564,Manufacturing
+VN-Site-565 (Chemical),VN,Vietnam,3,3,5,2,5,3,2,3.0,2,VN-Site-565,Chemical
+VN-Site-566 (Manufacturing),VN,Vietnam,3,3,5,3,5,3,2,2.0,2,VN-Site-566,Manufacturing
+CN-Site-567 (Packaging),CN,China,3,2,5,4,5,2,2,2.0,1,CN-Site-567,Packaging
+VN-Site-568 (Manufacturing),VN,Vietnam,3,1,5,4,5,3,2,3.0,3,VN-Site-568,Manufacturing
+KH-Site-569 (Manufacturing),KH,Cambodia,3,3,5,4,5,3,2,3.0,1,KH-Site-569,Manufacturing
+CN-Site-570 (Manufacturing),CN,China,3,2,4,3,4,2,2,2.0,2,CN-Site-570,Manufacturing
+IN-Site-571 (Manufacturing),IN,India,3,3,4,4,4,3,3,3.0,3,IN-Site-571,Manufacturing
+CN-Site-572 (Footwear),CN,China,3,2,5,4,5,2,2,2.0,1,CN-Site-572,Footwear
+VN-Site-573 (Textile),VN,Vietnam,4,3,5,5,5,3,2,3.0,2,VN-Site-573,Textile
+ES-Site-574 (Manufacturing),ES,Spain,2,3,3,3,3,1,3,1.0,5,ES-Site-574,Manufacturing
+ID-Site-575 (Manufacturing),ID,Indonesia,3,2,4,3,4,2,2,3.0,5,ID-Site-575,Manufacturing
+ID-Site-576 (Manufacturing),ID,Indonesia,3,2,5,2,5,2,2,4.0,5,ID-Site-576,Manufacturing
+ID-Site-577 (Footwear),ID,Indonesia,3,2,4,3,4,2,2,3.0,5,ID-Site-577,Footwear
+VN-Site-578 (Manufacturing),VN,Vietnam,3,2,5,3,5,3,2,2.0,2,VN-Site-578,Manufacturing
+VN-Site-579 (Manufacturing),VN,Vietnam,3,3,5,2,5,3,2,2.0,2,VN-Site-579,Manufacturing
+ID-Site-580 (Manufacturing),ID,Indonesia,3,1,3,4,4,2,2,3.0,4,ID-Site-580,Manufacturing
+KH-Site-581 (Textile),KH,Cambodia,3,3,5,4,5,3,2,3.0,2,KH-Site-581,Textile
+VN-Site-582 (Footwear),VN,Vietnam,3,2,5,4,5,3,2,3.0,2,VN-Site-582,Footwear
+CN-Site-583 (Manufacturing),CN,China,3,2,4,3,4,2,2,2.0,4,CN-Site-583,Manufacturing
+IT-Site-584 (Manufacturing),IT,Italy,3,3,3,3,3,2,4,4.0,3,IT-Site-584,Manufacturing
+CN-Site-585 (Leather),CN,China,3,2,5,4,5,2,2,2.0,1,CN-Site-585,Leather
+ID-Site-586 (Manufacturing),ID,Indonesia,3,1,3,4,4,2,2,3.0,4,ID-Site-586,Manufacturing
+TW-Site-587 (Textile),TW,Taiwan,3,2,4,4,4,1,0,3.0,2,TW-Site-587,Textile
+VN-Site-588 (Manufacturing),VN,Vietnam,3,3,5,2,5,3,2,2.0,2,VN-Site-588,Manufacturing
+LK-Site-589 (Manufacturing),LK,Sri Lanka,4,4,4,4,4,3,3,3.0,3,LK-Site-589,Manufacturing
+TW-Site-590 (Manufacturing),TW,Taiwan,3,1,4,5,5,1,0,3.0,2,TW-Site-590,Manufacturing
+TH-Site-591 (Textile),TH,Thailand,3,3,4,3,4,3,3,3.0,4,TH-Site-591,Textile
+LK-Site-592 (Manufacturing),LK,Sri Lanka,3,2,4,4,4,3,3,3.0,3,LK-Site-592,Manufacturing
+VN-Site-593 (Manufacturing),VN,Vietnam,3,3,5,5,5,3,2,2.0,2,VN-Site-593,Manufacturing
+VN-Site-594 (Manufacturing),VN,Vietnam,3,3,5,2,5,3,2,2.0,2,VN-Site-594,Manufacturing
+ID-Site-595 (Leather),ID,Indonesia,3,2,4,2,4,2,2,4.0,4,ID-Site-595,Leather
+CN-Site-596 (Textile),CN,China,2,2,3,3,3,2,2,2.0,3,CN-Site-596,Textile
+VN-Site-597 (Textile),VN,Vietnam,3,2,5,4,5,3,2,3.0,2,VN-Site-597,Textile
+VN-Site-598 (Textile),VN,Vietnam,3,2,5,4,5,3,2,3.0,2,VN-Site-598,Textile
+CN-Site-599 (Manufacturing),CN,China,3,2,5,4,5,2,2,2.0,3,CN-Site-599,Manufacturing
+VN-Site-600 (Textile),VN,Vietnam,3,3,5,4,5,3,2,2.0,5,VN-Site-600,Textile
+CN-Site-601 (Textile),CN,China,3,2,5,3,5,2,2,2.0,2,CN-Site-601,Textile
+CN-Site-602 (Footwear),CN,China,3,2,5,4,5,2,2,2.0,3,CN-Site-602,Footwear
+KR-Site-603 (Textile),KR,South Korea,3,3,4,3,4,1,2,3.0,3,KR-Site-603,Textile
+CN-Site-604 (Textile),CN,China,3,2,5,3,5,2,2,2.0,5,CN-Site-604,Textile
+VN-Site-605 (Manufacturing),VN,Vietnam,3,3,5,2,5,3,2,2.0,2,VN-Site-605,Manufacturing
+CN-Site-606 (Manufacturing),CN,China,3,2,5,4,5,2,2,2.0,3,CN-Site-606,Manufacturing
+US-Site-607 (Textile),US,United States,3,3,3,3,3,1,4,4.0,1,US-Site-607,Textile
+LK-Site-608 (Manufacturing),LK,Sri Lanka,3,2,4,4,4,3,3,3.0,3,LK-Site-608,Manufacturing
+CN-Site-609 (Manufacturing),CN,China,3,2,5,3,5,2,2,2.0,2,CN-Site-609,Manufacturing
+VN-Site-610 (Manufacturing),VN,Vietnam,3,2,5,3,5,3,2,2.0,2,VN-Site-610,Manufacturing
+KH-Site-611 (Manufacturing),KH,Cambodia,3,3,5,4,5,3,2,2.0,1,KH-Site-611,Manufacturing
+KH-Site-612 (Textile),KH,Cambodia,3,3,5,4,5,3,2,3.0,2,KH-Site-612,Textile
+TH-Site-613 (Textile),TH,Thailand,3,3,5,3,5,3,3,3.0,5,TH-Site-613,Textile
+CN-Site-614 (Textile),CN,China,3,2,4,3,4,2,2,2.0,4,CN-Site-614,Textile
+VN-Site-615 (Manufacturing),VN,Vietnam,3,3,5,2,5,3,2,2.0,2,VN-Site-615,Manufacturing
+VN-Site-616 (Plastics),VN,Vietnam,3,3,5,2,5,3,2,2.0,2,VN-Site-616,Plastics
+TH-Site-617 (Textile),TH,Thailand,3,3,5,3,5,3,3,3.0,3,TH-Site-617,Textile
+VN-Site-618 (Manufacturing),VN,Vietnam,3,3,5,2,5,3,2,2.0,2,VN-Site-618,Manufacturing
+CN-Site-619 (Plastics),CN,China,3,2,5,4,5,2,2,2.0,1,CN-Site-619,Plastics
+US-Site-620 (Manufacturing),US,United States,3,1,5,3,5,1,4,3.0,1,US-Site-620,Manufacturing
+TH-Site-621 (Textile),TH,Thailand,3,4,4,4,4,3,3,2.0,5,TH-Site-621,Textile
+KH-Site-622 (Manufacturing),KH,Cambodia,3,3,5,4,5,3,2,3.0,2,KH-Site-622,Manufacturing
+CN-Site-623 (Footwear),CN,China,3,2,5,4,5,2,2,2.0,1,CN-Site-623,Footwear
+CN-Site-624 (Manufacturing),CN,China,3,2,5,3,5,2,2,2.0,2,CN-Site-624,Manufacturing
+CN-Site-625 (Textile),CN,China,3,2,5,3,5,2,2,2.0,5,CN-Site-625,Textile
+MX-Site-626 (Textile),MX,Mexico,3,2,3,5,5,3,4,3.0,1,MX-Site-626,Textile
+VN-Site-627 (Footwear),VN,Vietnam,3,3,5,4,5,3,2,2.0,5,VN-Site-627,Footwear
+KR-Site-628 (Textile),KR,South Korea,3,3,5,3,5,1,2,3.0,1,KR-Site-628,Textile
+CN-Site-629 (Textile),CN,China,3,3,4,4,4,2,2,2.0,3,CN-Site-629,Textile
+CN-Site-630 (Footwear),CN,China,3,2,5,3,5,2,2,2.0,1,CN-Site-630,Footwear
+VN-Site-631 (Textile),VN,Vietnam,3,2,4,3,4,3,2,3.0,3,VN-Site-631,Textile
+VN-Site-632 (Manufacturing),VN,Vietnam,3,3,5,2,5,3,2,2.0,2,VN-Site-632,Manufacturing
+TW-Site-633 (Leather),TW,Taiwan,3,2,4,4,4,1,0,3.0,2,TW-Site-633,Leather
+EG-Site-634 (Textile),EG,Egypt,3,5,2,4,5,3,4,2.0,5,EG-Site-634,Textile
+TW-Site-635 (Manufacturing),TW,Taiwan,3,2,4,4,4,1,0,3.0,2,TW-Site-635,Manufacturing
+VN-Site-636 (Footwear),VN,Vietnam,3,3,5,4,5,3,2,2.0,5,VN-Site-636,Footwear
+KH-Site-637 (Manufacturing),KH,Cambodia,3,3,5,4,5,3,2,3.0,2,KH-Site-637,Manufacturing
+VN-Site-638 (Manufacturing),VN,Vietnam,4,3,5,5,5,3,2,3.0,2,VN-Site-638,Manufacturing
+KR-Site-639 (Manufacturing),KR,South Korea,3,3,4,3,4,1,2,3.0,3,KR-Site-639,Manufacturing
+ID-Site-640 (Manufacturing),ID,Indonesia,3,1,3,4,4,2,2,3.0,4,ID-Site-640,Manufacturing
+CN-Site-641 (Textile),CN,China,2,1,4,3,4,2,2,2.0,3,CN-Site-641,Textile
+LK-Site-642 (Manufacturing),LK,Sri Lanka,4,4,4,4,4,3,3,3.0,3,LK-Site-642,Manufacturing
+VN-Site-643 (Manufacturing),VN,Vietnam,3,3,5,2,5,3,2,2.0,2,VN-Site-643,Manufacturing
+IT-Site-644 (Manufacturing),IT,Italy,4,2,4,5,5,2,4,4.0,1,IT-Site-644,Manufacturing
+KR-Site-645 (Textile),KR,South Korea,3,3,5,3,5,1,2,3.0,1,KR-Site-645,Textile
+HN-Site-646 (Manufacturing),HN,Honduras,3,1,5,3,5,4,4,3.0,1,HN-Site-646,Manufacturing
+AR-Site-647 (Manufacturing),AR,Unknown,4,2,4,5,5,3,5,4.0,1,AR-Site-647,Manufacturing
+LK-Site-648 (Manufacturing),LK,Sri Lanka,3,2,4,4,4,3,3,3.0,3,LK-Site-648,Manufacturing

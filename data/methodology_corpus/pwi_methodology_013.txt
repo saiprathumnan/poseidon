@@ -1,0 +1,14 @@
+uency | Method
+P1 Site | Monthly | Direct measurement and internal audit of site meters and treatment data
+P2 Sub-Basin | Periodic | Project-level documentation + third-party / community verification
+P3 Basin | Periodic | Multi-stakeholder reporting and independent basin-level validation
+How VWBA 2.0 plugs into the PWI build
+Availability (P1/P2/P3): use VWBA to compute the litres of 'Water Savings' and 'Water Offset' that feed each Availability cell — instead of ad-hoc estimates.
+Every offset figure should carry a baseline, an additionality note, and an uncertainty band — exactly the 'source · formula · assumptions · confidence' the judges look for.
+Building a VWBA-aligned calculator into the engine is a strong differentiator and is explicitly encouraged in the PWI Signature Challenge.
+Term | Definition
+Replenishment Needed | Freshwater withdrawn minus wastewater discharged — the volume to be replenished
+Water Savings (P1) | Recycled + reclaimed/grey + rainwater that reduces freshwater dependence on-site
+Water Offset (P2/P3) | Volume restored/recharged to the basin via projects (recharge, wetlands, NbS)
+WASH | Water, Sanitation & Hygiene access (WHO standard 50–100 L/person/day)
+TS

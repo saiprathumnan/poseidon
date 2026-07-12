@@ -1,0 +1,9 @@
+ concept and its technical guidance (the earlier 'Net Positive Water Impact / NPWI' ambition was reframed as 'Positive Water Impact / PWI').
+VWBA 2.0 & WQBA (WRI, LimnoTech, Bluerisk, BEF) — benefit-quantification methods for the Availability and Quality dimensions.
+Alliance for Water Stewardship (AWS) Standard 2.0 — the catchment-based, certifiable site water-stewardship standard. Its five-step continual-improvement cycle is a clean operational backbone for a PWI programme: 1) Gather & understand · 2) Commit & plan · 3) Implement · 4) Evaluate · 5) Communicate & disclose. PWI supplies the impact metric; AWS supplies the process and verification discipline.
+SBTN Freshwater · CDP Water · GRI 303 · CSRD/ESRS — complementary target & disclosure frameworks PWI aligns with (WRC publishes a CSRD–PWI crosswalk).
+11. Key resources & links
+Authoritative public sources for the framework, the benefit-accounting methods, and the build-relevant data. (All external; no client-confidential content.)
+Framework — Positive Water Impact
+WRC — Positive Water Impact (PWI) overview — ceowatermandate.org/resilience/positive-water-impact/
+WRC — PWI / NPWI Technical Guidance (Sept 2024 PDF) — ceowatermanda

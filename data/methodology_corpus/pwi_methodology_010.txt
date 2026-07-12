@@ -1,0 +1,17 @@
+Wider basin (~up to 60 km) | Stakeholder-driven; collective action | 12–36 months; highest
+Dimension | Definition | Pillar weight
+Availability | Water use reduction, recycling, replenishment and restoration | 40%
+Accessibility | WASH access for employees and local communities (WHO 50–100 L/person/day) | 30%
+Water Quality | Removal of pollutants (TSS, Total-N, Total-P) from discharged water | 30%
+Roll-up formulas
+Cell score (P×D) = Benefit delivered ÷ Cell target  (capped at 1.0)
+Pillar score = (Availability × 0.40) + (Accessibility × 0.30) + (Water Quality × 0.30)
+Site PWI score = (P1 score + P2 score + P3 score) ÷ 3
+Portfolio PWI score = (Σ Site PWI scores ÷ number of sites) × 100
+Quantity | Definition
+Freshwater Withdrawal | Municipal/city + ground + surface + rainwater + condensate (from external steam), in litres
+Reused Water | Recycled water + reclaimed/grey water (adds to total consumption but is not freshwater)
+Wastewater Discharged | Total wastewater returned to the basin (litres)
+Replenishment Needed (Losses) | Freshwater Withdrawal − Wastewater Discharged (the freshwater loss to be replenished)
+Cell | Target | Benefit (numerator) | Score
+P1 | 0.20 × Replenishment Needed (

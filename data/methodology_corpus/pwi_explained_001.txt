@@ -1,0 +1,13 @@
+t targeted (capped at 1.0)
+Pillar score = Availability×0.40 + Accessibility×0.30 + Water Quality×0.30
+Site PWI score = average of the three pillar scores (P1, P2, P3)
+Portfolio PWI score = average of all sites' scores × 100
+A score of 100% means the site (or portfolio) has reached Net Positive Water Impact across the whole grid. The exact target formulas are in the Methodology Guide.
+4. What this means for your hackathon build
+Start map-first: identify the basin, then everything is measured against that basin's stress and the site's losses.
+Model the 3×3 grid explicitly — nine target areas, each with a benefit, a target, and a score.
+Make every number defensible: show its source, formula, assumptions and a confidence rating. Verifiability is the product.
+Think in litres, kilograms and people — the three currencies of Availability, Quality and Accessibility.
+Net Positive = give back ≥ you take, in the same basin. If your demo proves that with credible numbers, you've nailed the brief.
+5. Mini-glossary
+Lineage & standards: PWI is based on the Positive Water Impact approach developed by the Water Resilience Coalition (WRC) under the UN Global Compact CEO Water Mandate. (In 2024–25 the

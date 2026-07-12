@@ -1,0 +1,11 @@
+permit is compliance, not a claimable benefit — only the reduction below the legal limit (or not otherwise required) counts. Always state the baseline, avoid double-counting, and claim the conservative (lower) end of the range.
+5. How it fits Hydris
+PWI framework: WQBA supplies the Quality dimension of Positive Water Impact (alongside VWBA for Availability, and people-served for Access). See the PWI Methodology guide in the pack.
+Hydris's edge (context, not a task): everyone else estimates quality benefit once a year; Hydris computes it from real treatment data. That WQBA engine is internal — for the Challenge, work with the benefit outputs provided.
+6. Official references (start here)
+WQBA — primary sources
+WRI — Water Quality Benefit Accounting (guidance + downloadable guidebook) — www.wri.org/research/water-quality-benefit-accounting
+LimnoTech — WQBA hub — www.limno.com/water-quality-benefit-accounting/
+The Nature Conservancy — WQBA guidebook (PDF) — www.nature.org/content/dam/tnc/nature/en/documents/w/a/Water_Quality_Benefit_Accounting.pdf
+LimnoTech — 'Beyond Volumes: quantifying water-quality benefits' — www.limno.com/wqba-beyond-volumes/
+WRI — launch note: new WQBA & VWBA gui

@@ -1,0 +1,13 @@
+hdrawal − Wastewater Discharged (the freshwater loss to be replenished)
+Cell | Target | Benefit (numerator) | Score
+P1 | 0.20 × Replenishment Needed (baseline) | Water Savings = Recycled + Reclaimed/Grey + Rainwater harvested | Savings ÷ P1 target
+P2 | 0.40 × Replenishment Needed (baseline) | Sub-Basin Water Offset = Rainwater harvesting + Groundwater recharge + Gardening/landscape | Offset ÷ P2 target
+P3 | 0.40 × Replenishment Needed (baseline) | Basin Water Offset = Nature-based solutions + Wetlands restoration + Other | Offset ÷ P3 target
+Cell | Target | Benefit | Score
+P1 | Number of employees (current year) | Employees with WASH access | = 1.0 (WASH for all employees is required by the supplier code of conduct)
+P2 | Employees × ((Avg. family size − 1) ÷ 2) | People given WASH access in the sub-basin | WASH impact (sub-basin) ÷ P2 target
+P3 | Employees × ((Avg. family size − 1) ÷ 2) | People given WASH access in the basin | WASH impact (basin) ÷ P3 target
+Cell | Target | Score basis
+P1 | 90% pollutant reduction | Score = % pollutant reduction ÷ 90%
+P2 | +5% incremental (→ 95% cumulative) | Enhanced sub-basin treatment beyond P1
+P3 | +5% incremental (→ 100% cumulative) | Basin-w

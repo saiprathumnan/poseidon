@@ -1,0 +1,15 @@
+streamlit==1.50.0
+fastapi==0.115.5
+uvicorn[standard]==0.32.1
+pydantic==2.10.3
+pandas==2.3.3
+numpy
+openpyxl==3.1.5
+python-docx==1.1.2
+langchain==0.3.9
+langchain-community==0.3.9
+langchain-ollama==0.2.1
+faiss-cpu==1.9.0.post1
+plotly==5.24.1
+pydeck==0.9.1
+requests==2.32.3

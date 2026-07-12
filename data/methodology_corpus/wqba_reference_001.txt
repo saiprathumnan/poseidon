@@ -1,0 +1,12 @@
+ality challenge it addresses.
+Set the spatial and temporal boundary (which water body / catchment, what period).
+Establish the baseline / counterfactual — what would have happened without the project.
+Quantify the water-quality benefit (e.g. kg of TSS / N / P reduced) versus that baseline.
+Address additionality, attribution and uncertainty (no double-counting; state confidence).
+Track over time and communicate transparently, with sources and assumptions.
+3. What it covers
+Pollutants: nutrients (nitrogen, phosphorus), sediment (TSS), bacteria, temperature, and metals.
+Activities: agricultural, urban, sanitation, legacy-contaminant, and landscape-management measures — and, for industrial sites, wastewater-treatment enhancement (Hydris's context).
+Benefit unit: mass of pollutant reduced (kg), quantified against a baseline — load-based, not just concentration.
+4. The integrity rule that matters most: additionality
+You can only claim benefit BEYOND what regulation already requires. Pollutant removal a plant does just to meet its discharge permit is compliance, not a claimable benefit — only the reduction below the legal limit (or not otherwise required) counts. Always state the baseline

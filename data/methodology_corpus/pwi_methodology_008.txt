@@ -1,0 +1,12 @@
+ydroBASINS — watershed boundaries — www.hydrosheds.org/
+UN Global Compact — CEO Water Mandate — ceowatermandate.org/
+Appendix A — Water mass balance
+Conceptual flow for a site (all volumes in litres):
+In: Freshwater Withdrawal (municipal + ground + surface + rainwater + condensate) + Reused Water (recycled + reclaimed/grey).
+Out: Wastewater Discharged to basin + consumptive losses (evaporation, product, etc.).
+Replenishment Needed = Freshwater Withdrawal − Wastewater Discharged. PWI projects across P1–P3 must replenish this volume (20/40/40) to reach Net Positive.
+Appendix B — Glossary
+Provenance note. This methodology is an independent, generic reformulation for the Hydris hackathon. It contains no client names, internal personnel, internal systems, confidential site lists, or proprietary links. The framework and formulas reflect the publicly-described Net Positive Water Impact approach (Water Resilience Coalition / UN CEO Water Mandate).
+How to use this in the hackathon
+Build an engine that takes site + basin data and computes the nine PWI cell scores, the three pillar scores, and the site/portfolio PWI score.
+Every figure must carry: source, formula, assumptions, and a confidenc

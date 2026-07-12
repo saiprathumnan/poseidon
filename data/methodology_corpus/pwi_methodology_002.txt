@@ -1,0 +1,16 @@
+ areas)
+5.1 Foundational quantities
+5.2 Availability (water quantity)
+Note: the three Availability targets sum to 1.00 × Replenishment Needed — i.e., full replenishment of the freshwater lost, split 20/40/40 across site, sub-basin and basin.
+5.3 Accessibility (WASH)
+Avg. family size is taken from the most recent census as of the baseline year; WHO access standard is 50–100 L/person/day.
+5.4 Water Quality (pollutant removal)
+Sites test influent (to the treatment plant) and effluent (discharged) concentrations — at minimum weekly — for the three common basin contaminants: TSS, Total-N and Total-P.
+6. Target-setting
+Targets are set once, from baseline-year data, and held constant through the target period.
+Availability targets derive from Replenishment Needed (baseline): P1 = 0.2×, P2 = 0.4×, P3 = 0.4×.
+Accessibility targets derive from employee count and average family size (P2/P3); P1 = employee count.
+Water-quality targets are fixed thresholds: P1 90%, P2 +5% (95% cumulative), P3 +5% (100% cumulative).
+Metrics are time-to-date (trailing) and adjusted by attributable-production % where a site serves multiple customers.
+7. Implementation cycle
+This operational cycle maps to the WRC f

@@ -1,0 +1,15 @@
+nt reduction ÷ 90%
+P2 | +5% incremental (→ 95% cumulative) | Enhanced sub-basin treatment beyond P1
+P3 | +5% incremental (→ 100% cumulative) | Basin-wide collective action toward zero net pollution
+Pollutant-removal formulas (TSS, Total-P, Total-N)
+% Pollutant Reduction = (TSS removed + Total-P removed + Total-N removed) ÷ (Influent TSS + Influent P + Influent N) × 100
+Pollutant removed (kg/month) = ([(Influent mg/L ÷ 1,000,000) × 1,000 × Freshwater Withdrawal L] − [(Effluent mg/L ÷ 1,000,000) × 1,000 × Freshwater Withdrawal L]) × 30.4375
+(30.4375 = average days per month; apply per pollutant, then sum.)
+Phase | Duration | Activities
+1. Baseline & risk assessment | ~3 months | Establish basin context, water balance, baseline metrics and risk profile
+2. Project creation | ~6 months | Design the P1–P3 project portfolio across all three dimensions; set targets
+3. Implementation | ~9 months | Execute projects; collect monthly operational data
+4. Verification | ~3 months | Measure, validate and report progress against targets
+Pillar | Frequency | Method
+P1 Site | Monthly | Direct measurement and internal audit of site meters and treatment data
+P2 Sub-Basin | Periodic | Project-level doc
