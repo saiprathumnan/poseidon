@@ -1,6 +1,0 @@
-b-basin = local part)
-Replenishment Needed | Freshwater withdrawn minus wastewater returned — the water you owe back
-WASH | Water, Sanitation & Hygiene access for people
-TSS / N / P | Total Suspended Solids / Nitrogen / Phosphorus — the tracked pollutants
-Water offset | Water restored or recharged to the basin via projects (rainwater, recharge, wetlands)
-Net Positive | Total water benefit ≥ total water impact, in the same basin

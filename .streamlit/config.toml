@@ -1,9 +1,0 @@
-# Force the light theme so text stays dark on POSEIDON's light water background.
-# Without this, users whose system prefers dark mode get white text on the
-# app's pale gradient (invisible labels, chat input, dataframe text).
-[theme]
-base = "light"
-primaryColor = "#1B7FA6"
-backgroundColor = "#F7FCFC"
-secondaryBackgroundColor = "#EAF7F8"
-textColor = "#0E2A35"

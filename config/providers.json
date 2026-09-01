@@ -1,0 +1,11 @@
+{
+  "nasa_power": {
+    "enabled": true
+  },
+  "open_meteo": {
+    "enabled": true
+  },
+  "gesdisc_datarods": {
+    "enabled": false
+  }
+}

@@ -1,6 +1,0 @@
-restored/recharged to the basin via projects (recharge, wetlands, NbS)
-WASH | Water, Sanitation & Hygiene access (WHO standard 50–100 L/person/day)
-TSS / Total-N / Total-P | Total Suspended Solids / Nitrogen / Phosphorus — tracked pollutants
-Attributable-production % | Share of a multi-customer site's water impact assigned to the in-scope programme
-Influent / Effluent | Wastewater entering / leaving the treatment plant
-Net Positive Water Impact | Total quantified water benefit ≥ total water impact, within the same basin

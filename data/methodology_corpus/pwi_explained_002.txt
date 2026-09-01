@@ -1,8 +1,0 @@
-on the Positive Water Impact approach developed by the Water Resilience Coalition (WRC) under the UN Global Compact CEO Water Mandate. (In 2024–25 the WRC reframed its earlier 'Net Positive Water Impact / NPWI' ambition as 'Positive Water Impact / PWI' — the term used here.) It aligns with SBTN Freshwater, the Alliance for Water Stewardship (AWS), CDP Water and GRI 303. This is an independent, Hydris-authored explainer — no client-confidential content is included.
-6. Where to learn more (official resources)
-Start with these — they are the authoritative public sources behind PWI and behind the benefit-accounting methods you'll build with:
-WRC — Positive Water Impact (PWI) overview — ceowatermandate.org/resilience/positive-water-impact/
-WRC — PWI / NPWI Technical Guidance (Sept 2024 PDF) — ceowatermandate.org/wp-content/uploads/2024/09/NPWI_TechGuidance_F.pdf
-WRI — Volumetric Water Benefit Accounting 2.0 (VWBA 2.0) — www.wri.org/research/volumetric-water-benefit-accounting-2-0  — how to quantify the litres of benefit
-WRI Aqueduct — basin water-risk data — www.wri.org/aqueduct
-Full resource list, including Water Quality Benefit Accounting (WQBA) and the build-relevant data/APIs, is in
