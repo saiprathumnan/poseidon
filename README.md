@@ -2,6 +2,8 @@
 
 **An AI-native water stewardship copilot.** Poseidon lets you upload enterprise water-risk datasets and ask questions about them in plain English, reason about strategic "what if" scenarios, and explore live basin conditions anywhere on Earth via an interactive 3D globe. Everything runs locally except two optional external calls (Gemini for strategic reasoning, NASA/Open-Meteo for live weather) — your uploaded data itself never leaves the machine.
 
+![Poseidon home](docs/screenshots/home.jpg)
+
 ---
 
 ## What it does
@@ -17,6 +19,8 @@ A **Query Router** decides how to answer each question:
 
 ### 3. Basin Intelligence (interactive 3D globe)
 Click any point on a `react-globe.gl` / three.js globe to pull live conditions from **NASA POWER** (rainfall, soil wetness, temperature, evapotranspiration — MERRA-2/GPM/GLDAS), falling back to **Open-Meteo** with reduced-confidence insights if POWER is unavailable. Flood / drought / overall-health risk gauges each come with an explainable reason, a confidence score, and a source citation. 7D/30D/90D/1Y timeline, CSV/JSON export.
+
+![Chat + globe + basin gauges](docs/screenshots/basin-intelligence.jpg)
 
 ### 4. Provider registry & health
 A Settings console shows and toggles each external data provider (NASA POWER, Open-Meteo, World Bank water stress, GES DISC Data Rods — currently degraded upstream) and polls a real `/api/health` endpoint that confirms Ollama is up **and** the configured model is actually installed, not just that the process is running.
