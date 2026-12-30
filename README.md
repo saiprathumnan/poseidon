@@ -1,135 +1,196 @@
 # Project Poseidon
 
-**An AI-native water stewardship copilot.** Poseidon lets you upload enterprise water-risk datasets and ask questions about them in plain English, reason about strategic "what if" scenarios, and explore live basin conditions anywhere on Earth via an interactive 3D globe. Everything runs locally except two optional external calls (Gemini for strategic reasoning, NASA/Open-Meteo for live weather) — your uploaded data itself never leaves the machine.
+**An AI copilot for corporate water-risk data: ask questions in plain English, test "what if" scenarios, and check live basin conditions anywhere on Earth.**
+
+Poseidon lets a sustainability team upload their water-risk spreadsheets and query them conversationally. A local LLM turns questions into SQL, a security guard checks every query before it runs, and a 3D globe pulls live rainfall, soil and drought signals from NASA. Uploaded data stays on the machine; the only outside calls are optional (Gemini for strategic reasoning, NASA POWER and Open-Meteo for weather).
+
+![React](https://img.shields.io/badge/React-18-61DAFB?logo=react&logoColor=black)
+![FastAPI](https://img.shields.io/badge/FastAPI-backend-009688?logo=fastapi&logoColor=white)
+![DuckDB](https://img.shields.io/badge/DuckDB-query%20engine-FFF000?logo=duckdb&logoColor=black)
+![Ollama](https://img.shields.io/badge/Ollama-qwen2.5--coder%3A7b-black)
+![Gemini](https://img.shields.io/badge/Gemini-2.5%20Flash-4285F4?logo=google&logoColor=white)
+![three.js](https://img.shields.io/badge/three.js-globe-000000?logo=threedotjs)
 
 ![Poseidon home](docs/screenshots/home.jpg)
 
 ---
 
-## What it does
+## Why it exists
 
-### 1. Enterprise data copilot (text-to-SQL chat)
-Upload CSV/XLSX files across 10 water-stewardship categories (risk assessments, CDP reports, site prioritization, basin pipeline data, …). Ask a question in plain English; a locally-hosted LLM (Ollama, `qwen2.5-coder:7b`) writes a DuckDB `SELECT`, an AST-based guard (`sql_guard.py`, via `sqlglot`) validates it before it ever runs, and the LLM turns the result into a business summary with ESG recommendations. Up to 3 self-correcting retries on a rejected or failing query.
+Companies track water risk across dozens of sites in spreadsheets: risk assessments, CDP disclosures, site prioritisation, basin data. Answering a simple question ("which country has our highest flood risk?") usually means someone digging through files by hand. Poseidon makes that a chat question, keeps every number traceable to its source file, and keeps the data private by running the main model locally.
 
-### 2. Decision Intelligence (Analytics + Prediction engines)
-A **Query Router** decides how to answer each question:
-- Straightforward questions over the ingested data run through the SQL copilot above, alongside a pure-pandas **Analytics Engine** (`decision_engine.py`) that computes ground-truth portfolio metrics (risk distribution, highest-risk country, trend, …) with no LLM involved — every number traceable to its source file.
-- Hypothetical/strategic questions ("what if rainfall drops 20%", "should we expand into X") route to a **Prediction Engine** (`prediction_engine.py`) backed by Gemini 2.5 Flash, grounded with the Analytics Engine's real numbers and required to label everything else as a clearly-confidence-scored assumption.
-- If the data-driven path comes back empty for a question that implies a classification the dataset doesn't have (e.g. "north vs south region" with no such column), it falls back to the Prediction Engine to reason about it instead of flatly saying "no data."
+The hard part is safety. Letting an LLM write SQL against files on disk is effectively giving the chat box file read/write access. Poseidon's SQL guard is built to close that hole (see [Security model](#security-model)).
 
-### 3. Basin Intelligence (interactive 3D globe)
-Click any point on a `react-globe.gl` / three.js globe to pull live conditions from **NASA POWER** (rainfall, soil wetness, temperature, evapotranspiration — MERRA-2/GPM/GLDAS), falling back to **Open-Meteo** with reduced-confidence insights if POWER is unavailable. Flood / drought / overall-health risk gauges each come with an explainable reason, a confidence score, and a source citation. 7D/30D/90D/1Y timeline, CSV/JSON export.
+## Features
 
-![Chat + globe + basin gauges](docs/screenshots/basin-intelligence.jpg)
+### Data copilot (text-to-SQL chat)
+- Upload CSV or Excel files into 10 water-stewardship categories (WRI integration, risk assessments, site prioritisation, baseline and targets, CDP report, basin pipeline data and more).
+- Ask in plain English. A local model (Ollama, `qwen2.5-coder:7b`) writes a DuckDB `SELECT`, `sql_guard.py` validates it, DuckDB runs it, and the model writes a business summary with recommendations.
+- Answers that compare or rank countries can add national water-stress figures from the **World Bank** indicator API.
+- Up to 3 self-correcting attempts: if a query is rejected or fails, the error goes back to the model to fix.
 
-### 4. Provider registry & health
-A Settings console shows and toggles each external data provider (NASA POWER, Open-Meteo, World Bank water stress, GES DISC Data Rods — currently degraded upstream) and polls a real `/api/health` endpoint that confirms Ollama is up **and** the configured model is actually installed, not just that the process is running.
+### Decision intelligence
+A router picks the right engine for each question:
+- **Analytics engine** (`decision_engine.py`): plain pandas, no LLM. Computes ground-truth portfolio figures such as risk distribution, highest-risk country and trend, each traceable to its source file.
+- **Prediction engine** (`prediction_engine.py`): "what if" and strategy questions go to Gemini 2.5 Flash, grounded with the analytics engine's real numbers. Anything that isn't from the data must be labelled as an assumption with a confidence score.
+- If the data can't answer a question (for example it asks about regions the dataset doesn't have), Poseidon falls back to reasoning rather than just saying "no data".
 
----
+### Basin intelligence (3D globe)
+- Click anywhere on an interactive globe (`react-globe.gl` + three.js).
+- Live rainfall, soil wetness, temperature and evapotranspiration from **NASA POWER**, with **Open-Meteo** as a fallback.
+- Flood, drought and overall-health gauges, each with a reason, a confidence score and a source citation.
+- 7-day, 30-day, 90-day and 1-year timelines, with CSV/JSON export.
+
+![Chat, globe and basin gauges](docs/screenshots/basin-intelligence.jpg)
+
+### Data governance
+- **Audit log:** every upload and purge is recorded (JSONL) and viewable in the app.
+- **Retention policy:** preview, then purge non-critical rows older than N days. Critical categories (site prioritisation, baseline and targets, data governance, CDP report) are never purged.
+- **Provider console:** turn each external data source on or off, and a health check confirms Ollama is running *and* the right model is installed.
 
 ## Architecture
 
-```
-┌───────────────────────────────────────────────────────────┐
-│                React frontend (Vite, :5173)                │
-│  Home (chat+dashboard) · Knowledge Hub · Settings · Globe   │
-└───────────────────────────┬──────────────────────────────┘
-                             │ src/api.js
-                             ▼
-┌───────────────────────────────────────────────────────────┐
-│              FastAPI backend (main.py, :8420)               │
-│                                                             │
-│  ingestion.py        engine.py            decision_engine.py│
-│  ├ category registry ├ text-to-SQL loop   └ pandas metrics  │
-│  ├ csv/xlsx ingest   ├ self-correction    prediction_engine.py│
-│  ├ retention policy  └ small-talk escape  └ Gemini 2.5 Flash │
-│  └ audit + chat log         │                               │
-│                       sql_guard.py                          │
-│                       (AST validation)                      │
-│                                                             │
-│  weather_service.py   analytics_service.py   providers.py   │
-│  └ NASA POWER /       └ flood/drought/health  └ registry +  │
-│    Open-Meteo           risk computation        toggles     │
-└──────┬───────────┬───────────┬──────────┬──────────┬───────┘
-       ▼           ▼           ▼          ▼          ▼
-   data/*.csv   DuckDB      Ollama      Gemini    NASA POWER /
-   logs/*.jsonl (execution) (qwen2.5-  2.5 Flash   Open-Meteo
-                             coder:7b)  (strategic
-                                        reasoning)
+```mermaid
+flowchart LR
+    subgraph Browser
+        UI[React frontend<br/>Home: chat, dashboard, globe<br/>Knowledge Hub · Settings]
+    end
+    subgraph Backend[FastAPI backend]
+        Ingest[ingestion.py<br/>CSV/XLSX ingest,<br/>retention, audit]
+        Engine[engine.py<br/>text-to-SQL loop,<br/>self-correction]
+        Guard[sql_guard.py<br/>AST validation]
+        Decision[decision_engine.py<br/>pandas analytics]
+        Predict[prediction_engine.py<br/>what-if reasoning]
+        Weather[weather_service.py]
+        Analytics[analytics_service.py<br/>flood, drought, health risk]
+        Providers[providers.py<br/>registry and toggles]
+    end
+    Files[(data/*.csv<br/>logs/*.jsonl)]
+    Duck[(DuckDB)]
+    Ollama[Ollama<br/>local LLM]
+    Gemini[Gemini 2.5 Flash<br/>optional]
+    Climate[NASA POWER /<br/>Open-Meteo]
+
+    UI -- src/api.js --> Backend
+    Ingest --> Files
+    Engine --> Ollama
+    Engine --> Guard --> Duck
+    Duck -- reads --> Files
+    Decision --> Files
+    Predict -- grounded with real numbers --> Decision
+    Predict --> Gemini
+    Weather -- climate readings --> Analytics
+    Weather -- checks enabled --> Providers
+    Weather --> Climate
 ```
 
 ## Tech stack
 
 | Layer | Technology |
 |---|---|
-| Frontend | React 18, react-router-dom 6, Vite 5, `react-globe.gl` + three.js, topojson-client |
-| Backend | FastAPI + Uvicorn (Python) |
-| Data processing | pandas (+ openpyxl for Excel) |
-| Query engine | DuckDB (queries CSVs directly) |
-| Local LLM | Ollama running `qwen2.5-coder:7b` (text-to-SQL, summaries) |
-| Strategic reasoning | Gemini 2.5 Flash, called directly via REST (grounded with real portfolio numbers) |
-| SQL validation | sqlglot (DuckDB dialect AST parsing) |
-| External data | NASA POWER (agroclimatology), Open-Meteo (fallback), World Bank water stress |
-| Storage | Flat CSV files in `data/`, JSONL audit + chat logs in `logs/`, provider config in `config/providers.json` |
+| Frontend | React 18, React Router 6, Vite 5, react-globe.gl, three.js, topojson-client |
+| Backend | Python, FastAPI, Uvicorn |
+| Data | pandas, openpyxl, DuckDB (queries the CSVs directly) |
+| Local LLM | Ollama with `qwen2.5-coder:7b` (SQL generation and summaries) |
+| Strategic reasoning | Gemini 2.5 Flash over REST (optional) |
+| Query safety | sqlglot AST parsing (DuckDB dialect) |
+| External data | NASA POWER, Open-Meteo, World Bank |
+| Storage | CSV files in `data/`, JSONL logs in `logs/`, provider config in `config/providers.json` |
 
 ## Security model
 
-DuckDB can read and write arbitrary files on disk (`read_csv`, `COPY TO`, `ATTACH`, extensions, …). Handing an LLM's raw output straight to `duckdb.query()` would turn the chat box into an arbitrary file read/write primitive. `sql_guard.py` prevents this via a real sqlglot AST parse (not regex guessing):
+DuckDB can read and write arbitrary files (`read_csv`, `COPY TO`, `ATTACH`, extensions). Passing an LLM's output straight to DuckDB would turn the chat box into a file read/write tool. `sql_guard.py` parses every query into a syntax tree with sqlglot (not regex) and enforces three rules:
 
-1. **Exactly one statement, and it must be a SELECT** — no INSERT/UPDATE/DELETE/COPY/ATTACH/INSTALL/PRAGMA/CREATE/DROP/etc.
-2. **Every table reference must exactly match an ingested file** in `data/` — no arbitrary paths.
-3. **No dangerous functions** anywhere in the query tree — `read_csv`, `read_json`, `read_parquet`, `glob`, `system`, `getenv`, and friends are all blocked even inside a SELECT.
+1. **One statement, and it must be a `SELECT`.** No `INSERT`, `UPDATE`, `DELETE`, `COPY`, `ATTACH`, `INSTALL`, `PRAGMA`, `CREATE` or `DROP`.
+2. **Every table must be a file that was actually uploaded.** No arbitrary paths.
+3. **No dangerous functions anywhere in the query**, including `read_csv`, `read_json`, `read_parquet`, `glob`, `system` and `getenv`.
 
-Violations raise a human-readable error fed back to the LLM for a self-correction retry. Secrets (`GEMINI_API_KEY`, `EARTHDATA_TOKEN`) are parsed manually from a gitignored `.env` at call time — never hardcoded, logged, or echoed.
+A rejected query returns a readable error to the model for another attempt. API keys are read from a gitignored `.env` at call time and are never logged or echoed.
 
-## Retention & audit
+## Getting started
 
-- **Audit log** — every ingest and retention purge is appended to `logs/audit.log` (JSONL), readable via `/api/audit`.
-- **Chat log** — every chat exchange (question, SQL, row count, summary, intent, analytics snapshot) is appended to `logs/chat_history.jsonl` for future model training/analysis.
-- **Retention policy** — `/api/retention/preview` (dry-run) and `/api/retention/execute` purge non-critical rows older than N days. Critical categories (Site Prioritization, Baseline & Targets, Data Governance, CDP Report) are never purged.
+### Prerequisites
+- Python 3.13+
+- Node.js
+- [Ollama](https://ollama.com) with the model pulled:
 
-## How to run
-
-**Prerequisites:** Node.js, Python 3.13+, and [Ollama](https://ollama.com) with the model pulled:
-
-```sh
+```bash
 ollama pull qwen2.5-coder:7b
 ```
 
-**Configure secrets** — copy `.env.example` to `.env` and fill in what you have:
+### Configure (optional keys)
 
-```sh
+```bash
 cp .env.example .env
 ```
 
-- `GEMINI_API_KEY` — optional, enables the Prediction Engine for strategic/"what if" questions. Without it, those questions return a friendly "not configured" message instead of crashing.
-- `EARTHDATA_TOKEN` — optional, for the NASA GES DISC Data Rods adapter (currently ships disabled — the upstream endpoint returns HTML, not data).
+| Variable | Purpose |
+|---|---|
+| `GEMINI_API_KEY` | Turns on the prediction engine for "what if" questions. Without it, those questions get a "not configured" message. |
+| `EARTHDATA_TOKEN` | For the NASA GES DISC Data Rods adapter, which currently ships disabled (see limitations). |
 
-**Backend** (port 8420):
+### Run
 
-```sh
+```bash
+# Backend (port 8420)
 pip install -r requirements.txt
 python -m uvicorn main:app --port 8420
-```
 
-**Frontend** (port 5173):
-
-```sh
+# Frontend (port 5173), second terminal
 npm install
 npm run dev
 ```
 
-Open http://localhost:5173. On Windows, `start-poseidon.ps1` automates all of the above — it verifies Ollama is running with the right model installed, checks that port 8420 is actually held by Poseidon (not a stray process) before reusing it, and runs the backend inside a self-restarting watchdog.
+Open http://localhost:5173. On Windows, `start-poseidon.ps1` does all of this: it checks Ollama and the model, makes sure port 8420 belongs to Poseidon, and runs the backend under a self-restarting watchdog.
 
-> **Notes**
-> - CORS is regex-matched to any `localhost`/`127.0.0.1` port, so the frontend works regardless of which port Vite lands on.
-> - On a CPU-only machine the 7B model answers in roughly 60–90s for simple questions, up to a few minutes for open-ended ones with a Prediction Engine fallback. Swap `MODEL` in `engine.py` for a smaller model for faster responses.
+On a CPU-only machine the 7B model takes about 60–90 seconds for simple questions. Change `MODEL` in `engine.py` to a smaller model for faster answers.
+
+## API overview
+
+| Method | Endpoint | Purpose |
+|---|---|---|
+| `POST` | `/api/upload` | Upload a CSV/XLSX into a category |
+| `POST` | `/api/chat` | Ask a question (routed to SQL copilot or prediction engine) |
+| `GET` | `/api/basin` | Live conditions and risk gauges for a location |
+| `GET` | `/api/globe` | Data for the globe view |
+| `GET` | `/api/schema` | Columns of every ingested file |
+| `GET` | `/api/audit` | Audit log |
+| `POST` | `/api/retention/preview` · `/execute` | Dry-run or run the retention purge |
+| `GET`/`POST` | `/api/providers` | List or toggle data providers |
+| `GET` | `/api/health` | Backend, Ollama and model health |
 
 ## Known limitations
 
-- Basin intelligence is at country/point resolution (centroid), not true watershed polygons.
-- The Decision Intelligence "merge" step (Analytics + Prediction reconciled into a single answer) isn't built yet — today the router picks exactly one engine per question.
-- GES DISC Data Rods adapter is built and authenticated but ships disabled — the upstream endpoint currently serves an HTML shell instead of data.
-- The watchdog (`start-poseidon.ps1`) survives backend crashes but not a full machine reboot; there's no OS-level auto-start configured yet.
+- Basin intelligence works at point or country-centroid resolution, not true watershed boundaries.
+- The router picks one engine per question; merging analytics and prediction into one answer isn't built yet.
+- The NASA GES DISC Data Rods adapter is built and authenticated but disabled, because the upstream endpoint currently returns an HTML page instead of data.
+- The Windows watchdog survives backend crashes but not a reboot.
+- There are no automated tests yet. Bugs found during live verification, with root causes, are written up in [AUDIT.md](AUDIT.md).
 
-See `AUDIT.md` for the full build/debugging history, including root-cause analyses of every bug found during live verification.
+## Roadmap
+
+- [ ] Merge analytics and prediction answers into one reconciled response
+- [ ] Watershed-level (basin polygon) resolution for the globe
+- [ ] Conversations page (chat history), Analytics page and executive Reports page; the navigation and placeholder pages exist, the features don't yet
+- [ ] Automated test suite
+- [ ] Re-enable GES DISC Data Rods once the upstream service returns data
+
+## Project structure
+
+```text
+main.py                 FastAPI app and routes
+engine.py               text-to-SQL loop with self-correction
+sql_guard.py            AST-based query validation
+ingestion.py            categories, upload, retention, audit and chat logs
+decision_engine.py      pandas analytics engine
+prediction_engine.py    Gemini-backed prediction engine
+intelligence.py         intent detection, World Bank context
+weather_service.py      NASA POWER / Open-Meteo client
+analytics_service.py    flood, drought and health risk
+providers.py            data-provider registry
+src/                    React frontend (pages, globe, charts, gauges)
+```
+
+## License
+
+No license yet. Add a LICENSE file (for example MIT) before others reuse the code.
